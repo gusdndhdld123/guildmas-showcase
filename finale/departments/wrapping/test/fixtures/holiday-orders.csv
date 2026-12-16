@@ -1,0 +1,27 @@
+﻿id,recipient,length_mm,width_mm,height_mm,weight_g,fragile,note
+A-1001,Ava Chen,420,310,120,1850,false,Board game
+A-1002,"Okafor, Chidi",310,230,85,640,true,"Glass ornament, handle with care"
+A-1003,José Álvarez,250,180,60,300,no,
+A-1004,"Grandma ""Nan"" Rose",600,400,300,4200,false,"Knitted blanket
+(tell her it's from everyone)"
+A-1005,李雷与韩梅梅的家人们,180,120,40,250,TRUE,
+
+A-1006,  Bo Peep  ,150,100,100,120,n,"  leading and trailing spaces  "
+A-1007,Santa's Elf #7,200,200,200,900,0,
+A-1008,Mei Lin,500,400,380,5200,false,Heavy dumbbell set
+A-1009,Zoë Müller,320,240,90,700,Yes,Fragile snow globe
+A-1002,Chidi Okafor,100,100,100,100,false,second row with a used id
+A-1010,Lars Åkesson,350,250,100,500,false,
+A-1011,Priya N.,300,200,100,12ab,false,
+A-1012,Tom,400,300,200,2000,maybe,
+A-1013,Short row,100,100,100
+A-1014,Ng Văn An,280,200,70,450,false,"📚 Book set, 3 volumes"
+A-1015,Rudolph,900,600,500,9000,false,Sleigh bell collection
+A-1016,"Cindy-Lou, Who",260,200,80,350,true,"Wrapped twice
+and tied with a ""big"" bow"
+A-1017,Max,0,100,100,100,false,
+A-1018,Hans Müller,430,330,190,3000,false,
+A-1019,Lucy,200,150,60,200,false,
+A-1020,Ørjan,340,240,110,800,TRUE,
+A-1021,Beau,550,440,330,6100,false,Tool kit
+A-1022,Eve,299,199,59,10,false,

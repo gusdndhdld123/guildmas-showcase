@@ -1,0 +1,642 @@
+{
+ "items": [
+  {
+   "id": "crate-00",
+   "weight": 24,
+   "volume": 10
+  },
+  {
+   "id": "crate-01",
+   "weight": 1,
+   "volume": 36
+  },
+  {
+   "id": "crate-02",
+   "weight": 11,
+   "volume": 58
+  },
+  {
+   "id": "crate-03",
+   "weight": 12,
+   "volume": 14,
+   "fragile": true
+  },
+  {
+   "id": "crate-04",
+   "weight": 19,
+   "volume": 78
+  },
+  {
+   "id": "crate-05",
+   "weight": 32,
+   "volume": 61
+  },
+  {
+   "id": "crate-06",
+   "weight": 8,
+   "volume": 14
+  },
+  {
+   "id": "crate-07",
+   "weight": 30,
+   "volume": 29
+  },
+  {
+   "id": "crate-08",
+   "weight": 24,
+   "volume": 36
+  },
+  {
+   "id": "crate-09",
+   "weight": 45,
+   "volume": 57,
+   "fragile": true
+  },
+  {
+   "id": "crate-10",
+   "weight": 36,
+   "volume": 1
+  },
+  {
+   "id": "crate-11",
+   "weight": 44,
+   "volume": 67
+  },
+  {
+   "id": "crate-12",
+   "weight": 50,
+   "volume": 75,
+   "fragile": true
+  },
+  {
+   "id": "crate-13",
+   "weight": 41,
+   "volume": 11
+  },
+  {
+   "id": "crate-14",
+   "weight": 35,
+   "volume": 79
+  },
+  {
+   "id": "crate-15",
+   "weight": 30,
+   "volume": 27,
+   "fragile": true
+  },
+  {
+   "id": "crate-16",
+   "weight": 39,
+   "volume": 38
+  },
+  {
+   "id": "crate-17",
+   "weight": 46,
+   "volume": 9
+  },
+  {
+   "id": "crate-18",
+   "weight": 50,
+   "volume": 7
+  },
+  {
+   "id": "crate-19",
+   "weight": 16,
+   "volume": 52
+  },
+  {
+   "id": "crate-20",
+   "weight": 35,
+   "volume": 58
+  },
+  {
+   "id": "crate-21",
+   "weight": 45,
+   "volume": 21,
+   "fragile": true
+  },
+  {
+   "id": "crate-22",
+   "weight": 43,
+   "volume": 54,
+   "fragile": true
+  },
+  {
+   "id": "crate-23",
+   "weight": 51,
+   "volume": 80
+  },
+  {
+   "id": "crate-24",
+   "weight": 53,
+   "volume": 9
+  },
+  {
+   "id": "crate-25",
+   "weight": 34,
+   "volume": 64
+  },
+  {
+   "id": "crate-26",
+   "weight": 26,
+   "volume": 11
+  },
+  {
+   "id": "crate-27",
+   "weight": 45,
+   "volume": 47
+  },
+  {
+   "id": "crate-28",
+   "weight": 54,
+   "volume": 61
+  },
+  {
+   "id": "crate-29",
+   "weight": 2,
+   "volume": 70,
+   "fragile": true
+  },
+  {
+   "id": "crate-30",
+   "weight": 46,
+   "volume": 52
+  },
+  {
+   "id": "crate-31",
+   "weight": 15,
+   "volume": 2
+  },
+  {
+   "id": "crate-32",
+   "weight": 11,
+   "volume": 27
+  },
+  {
+   "id": "crate-33",
+   "weight": 45,
+   "volume": 23
+  },
+  {
+   "id": "crate-34",
+   "weight": 22,
+   "volume": 32,
+   "fragile": true
+  },
+  {
+   "id": "crate-35",
+   "weight": 55,
+   "volume": 13
+  },
+  {
+   "id": "crate-36",
+   "weight": 11,
+   "volume": 2
+  },
+  {
+   "id": "crate-37",
+   "weight": 44,
+   "volume": 64
+  },
+  {
+   "id": "crate-38",
+   "weight": 36,
+   "volume": 29,
+   "fragile": true
+  },
+  {
+   "id": "crate-39",
+   "weight": 48,
+   "volume": 15,
+   "fragile": true
+  },
+  {
+   "id": "crate-40",
+   "weight": 53,
+   "volume": 12,
+   "fragile": true
+  },
+  {
+   "id": "crate-41",
+   "weight": 33,
+   "volume": 22
+  },
+  {
+   "id": "crate-42",
+   "weight": 32,
+   "volume": 6
+  },
+  {
+   "id": "crate-43",
+   "weight": 9,
+   "volume": 44
+  },
+  {
+   "id": "crate-44",
+   "weight": 34,
+   "volume": 27,
+   "fragile": true
+  },
+  {
+   "id": "crate-45",
+   "weight": 24,
+   "volume": 77
+  },
+  {
+   "id": "crate-46",
+   "weight": 34,
+   "volume": 38,
+   "fragile": true
+  },
+  {
+   "id": "crate-47",
+   "weight": 27,
+   "volume": 47
+  },
+  {
+   "id": "crate-48",
+   "weight": 37,
+   "volume": 44
+  },
+  {
+   "id": "crate-49",
+   "weight": 27,
+   "volume": 36,
+   "fragile": true
+  },
+  {
+   "id": "crate-50",
+   "weight": 54,
+   "volume": 52,
+   "fragile": true
+  },
+  {
+   "id": "crate-51",
+   "weight": 39,
+   "volume": 22
+  },
+  {
+   "id": "crate-52",
+   "weight": 26,
+   "volume": 62,
+   "fragile": true
+  },
+  {
+   "id": "crate-53",
+   "weight": 48,
+   "volume": 5
+  },
+  {
+   "id": "crate-54",
+   "weight": 17,
+   "volume": 46
+  },
+  {
+   "id": "crate-55",
+   "weight": 51,
+   "volume": 16
+  },
+  {
+   "id": "crate-56",
+   "weight": 31,
+   "volume": 35,
+   "fragile": true
+  },
+  {
+   "id": "crate-57",
+   "weight": 40,
+   "volume": 11
+  },
+  {
+   "id": "crate-58",
+   "weight": 27,
+   "volume": 28,
+   "fragile": true
+  },
+  {
+   "id": "crate-59",
+   "weight": 40,
+   "volume": 33
+  },
+  {
+   "id": "crate-60",
+   "weight": 40,
+   "volume": 46
+  },
+  {
+   "id": "crate-61",
+   "weight": 23,
+   "volume": 42
+  },
+  {
+   "id": "crate-62",
+   "weight": 44,
+   "volume": 45
+  },
+  {
+   "id": "crate-63",
+   "weight": 31,
+   "volume": 55
+  },
+  {
+   "id": "crate-64",
+   "weight": 51,
+   "volume": 65
+  },
+  {
+   "id": "crate-65",
+   "weight": 39,
+   "volume": 27
+  },
+  {
+   "id": "crate-66",
+   "weight": 29,
+   "volume": 67,
+   "fragile": true
+  },
+  {
+   "id": "crate-67",
+   "weight": 28,
+   "volume": 33
+  },
+  {
+   "id": "crate-68",
+   "weight": 14,
+   "volume": 20
+  },
+  {
+   "id": "crate-69",
+   "weight": 44,
+   "volume": 49,
+   "fragile": true
+  },
+  {
+   "id": "anvil",
+   "weight": 400,
+   "volume": 10
+  },
+  {
+   "id": "wardrobe",
+   "weight": 30,
+   "volume": 900
+  }
+ ],
+ "sled": {
+  "maxWeight": 100,
+  "maxVolume": 150,
+  "maxFragile": 2
+ },
+ "expected": {
+  "sleds": [
+   {
+    "items": [
+     "crate-35",
+     "crate-09"
+    ],
+    "weight": 100,
+    "volume": 70,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-28",
+     "crate-30"
+    ],
+    "weight": 100,
+    "volume": 113,
+    "fragile": 0
+   },
+   {
+    "items": [
+     "crate-50",
+     "crate-17"
+    ],
+    "weight": 100,
+    "volume": 61,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-40",
+     "crate-27",
+     "crate-29"
+    ],
+    "weight": 100,
+    "volume": 129,
+    "fragile": 2
+   },
+   {
+    "items": [
+     "crate-24",
+     "crate-33",
+     "crate-01"
+    ],
+    "weight": 99,
+    "volume": 68,
+    "fragile": 0
+   },
+   {
+    "items": [
+     "crate-23",
+     "crate-39"
+    ],
+    "weight": 99,
+    "volume": 95,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-64",
+     "crate-53"
+    ],
+    "weight": 99,
+    "volume": 70,
+    "fragile": 0
+   },
+   {
+    "items": [
+     "crate-55",
+     "crate-21"
+    ],
+    "weight": 96,
+    "volume": 37,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-12",
+     "crate-18"
+    ],
+    "weight": 100,
+    "volume": 82,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-11",
+     "crate-37",
+     "crate-03"
+    ],
+    "weight": 100,
+    "volume": 145,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-69",
+     "crate-62",
+     "crate-32"
+    ],
+    "weight": 99,
+    "volume": 121,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-22",
+     "crate-13",
+     "crate-19"
+    ],
+    "weight": 100,
+    "volume": 117,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-60",
+     "crate-59",
+     "crate-54"
+    ],
+    "weight": 97,
+    "volume": 125,
+    "fragile": 0
+   },
+   {
+    "items": [
+     "crate-57",
+     "crate-16",
+     "crate-04"
+    ],
+    "weight": 98,
+    "volume": 127,
+    "fragile": 0
+   },
+   {
+    "items": [
+     "crate-65",
+     "crate-51",
+     "crate-34"
+    ],
+    "weight": 100,
+    "volume": 81,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-48",
+     "crate-38",
+     "crate-47"
+    ],
+    "weight": 100,
+    "volume": 120,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-10",
+     "crate-14",
+     "crate-66"
+    ],
+    "weight": 100,
+    "volume": 147,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-20",
+     "crate-25",
+     "crate-15"
+    ],
+    "weight": 99,
+    "volume": 149,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-46",
+     "crate-44",
+     "crate-05"
+    ],
+    "weight": 100,
+    "volume": 126,
+    "fragile": 2
+   },
+   {
+    "items": [
+     "crate-41",
+     "crate-42",
+     "crate-63"
+    ],
+    "weight": 96,
+    "volume": 83,
+    "fragile": 0
+   },
+   {
+    "items": [
+     "crate-56",
+     "crate-07",
+     "crate-67",
+     "crate-36"
+    ],
+    "weight": 100,
+    "volume": 99,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-49",
+     "crate-58",
+     "crate-26",
+     "crate-31"
+    ],
+    "weight": 95,
+    "volume": 77,
+    "fragile": 2
+   },
+   {
+    "items": [
+     "crate-52",
+     "crate-45",
+     "crate-00"
+    ],
+    "weight": 74,
+    "volume": 149,
+    "fragile": 1
+   },
+   {
+    "items": [
+     "crate-08",
+     "crate-61",
+     "crate-68",
+     "crate-43"
+    ],
+    "weight": 70,
+    "volume": 142,
+    "fragile": 0
+   },
+   {
+    "items": [
+     "crate-02",
+     "crate-06"
+    ],
+    "weight": 19,
+    "volume": 72,
+    "fragile": 0
+   }
+  ],
+  "unplaceable": [
+   "anvil",
+   "wardrobe"
+  ]
+ }
+}

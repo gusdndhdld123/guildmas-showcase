@@ -1,0 +1,3109 @@
+{
+ "tasks": [
+  {
+   "id": "wire-28",
+   "duration": 9,
+   "deps": []
+  },
+  {
+   "id": "survey-01",
+   "duration": 9,
+   "deps": [
+    "survey-00",
+    "survey-00"
+   ]
+  },
+  {
+   "id": "paint-45",
+   "duration": 7,
+   "deps": []
+  },
+  {
+   "id": "roof-23",
+   "duration": 5,
+   "deps": [
+    "roof-22",
+    "frame-16",
+    "roof-22"
+   ]
+  },
+  {
+   "id": "dig-11",
+   "duration": 9,
+   "deps": []
+  },
+  {
+   "id": "roof-24",
+   "duration": 7,
+   "deps": []
+  },
+  {
+   "id": "survey-06",
+   "duration": 2,
+   "deps": [
+    "survey-01",
+    "survey-05"
+   ]
+  },
+  {
+   "id": "dig-07",
+   "duration": 0,
+   "deps": [
+    "survey-06",
+    "survey-04"
+   ]
+  },
+  {
+   "id": "dig-08",
+   "duration": 0,
+   "deps": [
+    "survey-00",
+    "survey-00"
+   ]
+  },
+  {
+   "id": "dig-09",
+   "duration": 8,
+   "deps": [
+    "survey-02"
+   ]
+  },
+  {
+   "id": "roof-20",
+   "duration": 1,
+   "deps": [
+    "frame-18"
+   ]
+  },
+  {
+   "id": "frame-15",
+   "duration": 0,
+   "deps": [
+    "dig-09"
+   ]
+  },
+  {
+   "id": "plumb-35",
+   "duration": 6,
+   "deps": [
+    "plumb-33",
+    "wire-27"
+   ]
+  },
+  {
+   "id": "survey-05",
+   "duration": 0,
+   "deps": [
+    "survey-00",
+    "survey-02",
+    "survey-00"
+   ]
+  },
+  {
+   "id": "test-61",
+   "duration": 9,
+   "deps": [
+    "stock-57",
+    "survey-03"
+   ]
+  },
+  {
+   "id": "fit-48",
+   "duration": 2,
+   "deps": [
+    "paint-41",
+    "paint-41",
+    "paint-44",
+    "paint-45",
+    "dig-07"
+   ]
+  },
+  {
+   "id": "survey-00",
+   "duration": 7,
+   "deps": []
+  },
+  {
+   "id": "frame-17",
+   "duration": 6,
+   "deps": [
+    "frame-15",
+    "dig-07",
+    "dig-12"
+   ]
+  },
+  {
+   "id": "dig-10",
+   "duration": 9,
+   "deps": [
+    "dig-08"
+   ]
+  },
+  {
+   "id": "stock-55",
+   "duration": 8,
+   "deps": [
+    "paint-39",
+    "fit-49"
+   ]
+  },
+  {
+   "id": "frame-19",
+   "duration": 6,
+   "deps": [
+    "frame-15",
+    "frame-13",
+    "frame-14"
+   ]
+  },
+  {
+   "id": "wire-32",
+   "duration": 9,
+   "deps": [
+    "frame-16"
+   ]
+  },
+  {
+   "id": "paint-41",
+   "duration": 0,
+   "deps": [
+    "plumb-34",
+    "plumb-38"
+   ]
+  },
+  {
+   "id": "survey-02",
+   "duration": 9,
+   "deps": [
+    "survey-00",
+    "survey-00"
+   ]
+  },
+  {
+   "id": "fit-49",
+   "duration": 9,
+   "deps": []
+  },
+  {
+   "id": "paint-42",
+   "duration": 9,
+   "deps": [
+    "paint-40",
+    "paint-41",
+    "roof-21",
+    "survey-06",
+    "survey-05"
+   ]
+  },
+  {
+   "id": "paint-43",
+   "duration": 3,
+   "deps": [
+    "paint-41",
+    "survey-01",
+    "survey-01"
+   ]
+  },
+  {
+   "id": "wire-27",
+   "duration": 5,
+   "deps": [
+    "roof-21",
+    "roof-22"
+   ]
+  },
+  {
+   "id": "frame-16",
+   "duration": 9,
+   "deps": [
+    "dig-11",
+    "dig-08"
+   ]
+  },
+  {
+   "id": "fit-46",
+   "duration": 4,
+   "deps": [
+    "paint-42",
+    "frame-17"
+   ]
+  },
+  {
+   "id": "stock-54",
+   "duration": 4,
+   "deps": []
+  },
+  {
+   "id": "plumb-37",
+   "duration": 6,
+   "deps": [
+    "wire-29",
+    "wire-29"
+   ]
+  },
+  {
+   "id": "roof-21",
+   "duration": 2,
+   "deps": [
+    "frame-14"
+   ]
+  },
+  {
+   "id": "plumb-33",
+   "duration": 3,
+   "deps": [
+    "wire-29",
+    "wire-28",
+    "dig-12"
+   ]
+  },
+  {
+   "id": "plumb-34",
+   "duration": 0,
+   "deps": [
+    "frame-14",
+    "wire-27",
+    "frame-13",
+    "roof-23"
+   ]
+  },
+  {
+   "id": "paint-44",
+   "duration": 0,
+   "deps": [
+    "plumb-36",
+    "survey-03",
+    "dig-09"
+   ]
+  },
+  {
+   "id": "plumb-36",
+   "duration": 9,
+   "deps": [
+    "survey-06",
+    "wire-28",
+    "wire-31",
+    "survey-04"
+   ]
+  },
+  {
+   "id": "dig-12",
+   "duration": 8,
+   "deps": [
+    "dig-08",
+    "dig-08",
+    "dig-11"
+   ]
+  },
+  {
+   "id": "roof-25",
+   "duration": 3,
+   "deps": [
+    "dig-09",
+    "frame-15",
+    "frame-19",
+    "roof-21",
+    "frame-13"
+   ]
+  },
+  {
+   "id": "roof-22",
+   "duration": 6,
+   "deps": []
+  },
+  {
+   "id": "wire-31",
+   "duration": 0,
+   "deps": [
+    "dig-11"
+   ]
+  },
+  {
+   "id": "plumb-38",
+   "duration": 7,
+   "deps": [
+    "wire-26",
+    "plumb-35",
+    "plumb-33"
+   ]
+  },
+  {
+   "id": "frame-18",
+   "duration": 8,
+   "deps": [
+    "frame-14"
+   ]
+  },
+  {
+   "id": "wire-26",
+   "duration": 4,
+   "deps": [
+    "frame-19"
+   ]
+  },
+  {
+   "id": "fit-47",
+   "duration": 0,
+   "deps": [
+    "plumb-35",
+    "roof-23"
+   ]
+  },
+  {
+   "id": "survey-04",
+   "duration": 7,
+   "deps": []
+  },
+  {
+   "id": "wire-29",
+   "duration": 5,
+   "deps": [
+    "survey-05",
+    "roof-23",
+    "survey-05"
+   ]
+  },
+  {
+   "id": "paint-40",
+   "duration": 4,
+   "deps": [
+    "plumb-38",
+    "plumb-38",
+    "plumb-37",
+    "roof-20"
+   ]
+  },
+  {
+   "id": "survey-03",
+   "duration": 4,
+   "deps": [
+    "survey-00",
+    "survey-00"
+   ]
+  },
+  {
+   "id": "frame-13",
+   "duration": 6,
+   "deps": [
+    "dig-10"
+   ]
+  },
+  {
+   "id": "stock-58",
+   "duration": 1,
+   "deps": [
+    "stock-54",
+    "stock-56"
+   ]
+  },
+  {
+   "id": "fit-51",
+   "duration": 9,
+   "deps": [
+    "paint-43",
+    "paint-44",
+    "fit-49",
+    "dig-12"
+   ]
+  },
+  {
+   "id": "stock-52",
+   "duration": 5,
+   "deps": [
+    "survey-05",
+    "paint-44"
+   ]
+  },
+  {
+   "id": "test-62",
+   "duration": 4,
+   "deps": [
+    "stock-57",
+    "stock-55",
+    "plumb-36"
+   ]
+  },
+  {
+   "id": "paint-39",
+   "duration": 1,
+   "deps": []
+  },
+  {
+   "id": "frame-14",
+   "duration": 6,
+   "deps": [
+    "survey-06",
+    "dig-09",
+    "dig-08",
+    "survey-01"
+   ]
+  },
+  {
+   "id": "stock-56",
+   "duration": 6,
+   "deps": [
+    "dig-12",
+    "fit-48"
+   ]
+  },
+  {
+   "id": "stock-57",
+   "duration": 3,
+   "deps": [
+    "stock-55",
+    "dig-07",
+    "stock-53"
+   ]
+  },
+  {
+   "id": "fit-50",
+   "duration": 9,
+   "deps": []
+  },
+  {
+   "id": "test-59",
+   "duration": 9,
+   "deps": []
+  },
+  {
+   "id": "test-60",
+   "duration": 7,
+   "deps": [
+    "roof-23",
+    "stock-53",
+    "frame-16"
+   ]
+  },
+  {
+   "id": "wire-30",
+   "duration": 3,
+   "deps": [
+    "wire-27",
+    "roof-23",
+    "wire-29",
+    "frame-19"
+   ]
+  },
+  {
+   "id": "stock-53",
+   "duration": 4,
+   "deps": []
+  },
+  {
+   "id": "test-63",
+   "duration": 4,
+   "deps": []
+  },
+  {
+   "id": "final-a",
+   "duration": 1,
+   "deps": [
+    "roof-24",
+    "test-61",
+    "wire-32",
+    "fit-46",
+    "roof-25",
+    "fit-47",
+    "stock-58",
+    "fit-51",
+    "stock-52",
+    "test-62",
+    "fit-50",
+    "test-59",
+    "test-60",
+    "wire-30",
+    "test-63"
+   ]
+  },
+  {
+   "id": "final-b",
+   "duration": 1,
+   "deps": [
+    "roof-24",
+    "test-61",
+    "wire-32",
+    "fit-46",
+    "roof-25",
+    "fit-47",
+    "stock-58",
+    "fit-51",
+    "stock-52",
+    "test-62",
+    "fit-50",
+    "test-59",
+    "test-60",
+    "wire-30",
+    "test-63"
+   ]
+  },
+  {
+   "id": "final-c",
+   "duration": 1,
+   "deps": [
+    "roof-24",
+    "test-61",
+    "wire-32",
+    "fit-46",
+    "roof-25",
+    "fit-47",
+    "stock-58",
+    "fit-51",
+    "stock-52",
+    "test-62",
+    "fit-50",
+    "test-59",
+    "test-60",
+    "wire-30",
+    "test-63"
+   ]
+  },
+  {
+   "id": "sign-off",
+   "duration": 0,
+   "deps": [
+    "final-a"
+   ]
+  }
+ ],
+ "calendar": {
+  "holidays": [
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2027-01-01",
+   "2027-01-02",
+   "2027-01-18",
+   "2027-01-18"
+  ]
+ },
+ "startDate": "2026-12-21",
+ "crewSize": 4,
+ "today": 18,
+ "progress": {
+  "wire-28": {
+   "status": "done",
+   "start": 0,
+   "finish": 10
+  },
+  "paint-45": {
+   "status": "done",
+   "start": 0,
+   "finish": 8
+  },
+  "dig-11": {
+   "status": "done",
+   "start": 0,
+   "finish": 10
+  },
+  "roof-24": {
+   "status": "done",
+   "start": 0,
+   "finish": 8
+  },
+  "survey-00": {
+   "status": "done",
+   "start": 0,
+   "finish": 8
+  },
+  "survey-01": {
+   "status": "running",
+   "start": 8,
+   "remaining": 2
+  },
+  "dig-08": {
+   "status": "done",
+   "start": 8,
+   "finish": 9
+  },
+  "dig-10": {
+   "status": "running",
+   "start": 9,
+   "remaining": 3
+  },
+  "survey-02": {
+   "status": "done",
+   "start": 8,
+   "finish": 18
+  },
+  "fit-49": {
+   "status": "done",
+   "start": 0,
+   "finish": 12
+  },
+  "frame-16": {
+   "status": "running",
+   "start": 10,
+   "remaining": 4
+  },
+  "stock-54": {
+   "status": "done",
+   "start": 0,
+   "finish": 4
+  },
+  "dig-12": {
+   "status": "done",
+   "start": 10,
+   "finish": 18
+  },
+  "roof-22": {
+   "status": "done",
+   "start": 0,
+   "finish": 9
+  },
+  "wire-31": {
+   "status": "done",
+   "start": 10,
+   "finish": 10
+  },
+  "survey-04": {
+   "status": "done",
+   "start": 0,
+   "finish": 9
+  },
+  "survey-03": {
+   "status": "done",
+   "start": 8,
+   "finish": 15
+  },
+  "paint-39": {
+   "status": "done",
+   "start": 0,
+   "finish": 1
+  },
+  "stock-55": {
+   "status": "running",
+   "start": 12,
+   "remaining": 4
+  },
+  "fit-50": {
+   "status": "done",
+   "start": 0,
+   "finish": 11
+  },
+  "test-59": {
+   "status": "done",
+   "start": 0,
+   "finish": 11
+  },
+  "stock-53": {
+   "status": "done",
+   "start": 0,
+   "finish": 7
+  },
+  "test-63": {
+   "status": "done",
+   "start": 0,
+   "finish": 6
+  }
+ },
+ "expected": {
+  "schedule": {
+   "makespan": 68,
+   "tasks": [
+    {
+     "id": "wire-28",
+     "start": 0,
+     "finish": 9,
+     "lateStart": 25,
+     "lateFinish": 34,
+     "slack": 25
+    },
+    {
+     "id": "paint-45",
+     "start": 0,
+     "finish": 7,
+     "lateStart": 51,
+     "lateFinish": 58,
+     "slack": 51
+    },
+    {
+     "id": "dig-11",
+     "start": 0,
+     "finish": 9,
+     "lateStart": 6,
+     "lateFinish": 15,
+     "slack": 6
+    },
+    {
+     "id": "roof-24",
+     "start": 0,
+     "finish": 7,
+     "lateStart": 60,
+     "lateFinish": 67,
+     "slack": 60
+    },
+    {
+     "id": "survey-00",
+     "start": 0,
+     "finish": 7,
+     "lateStart": 0,
+     "lateFinish": 7,
+     "slack": 0
+    },
+    {
+     "id": "survey-01",
+     "start": 7,
+     "finish": 16,
+     "lateStart": 13,
+     "lateFinish": 22,
+     "slack": 6
+    },
+    {
+     "id": "dig-08",
+     "start": 7,
+     "finish": 7,
+     "lateStart": 15,
+     "lateFinish": 15,
+     "slack": 8
+    },
+    {
+     "id": "dig-10",
+     "start": 7,
+     "finish": 16,
+     "lateStart": 18,
+     "lateFinish": 27,
+     "slack": 11
+    },
+    {
+     "id": "survey-02",
+     "start": 7,
+     "finish": 16,
+     "lateStart": 7,
+     "lateFinish": 16,
+     "slack": 0
+    },
+    {
+     "id": "dig-09",
+     "start": 16,
+     "finish": 24,
+     "lateStart": 16,
+     "lateFinish": 24,
+     "slack": 0
+    },
+    {
+     "id": "frame-15",
+     "start": 24,
+     "finish": 24,
+     "lateStart": 33,
+     "lateFinish": 33,
+     "slack": 9
+    },
+    {
+     "id": "survey-05",
+     "start": 16,
+     "finish": 16,
+     "lateStart": 22,
+     "lateFinish": 22,
+     "slack": 6
+    },
+    {
+     "id": "survey-06",
+     "start": 16,
+     "finish": 18,
+     "lateStart": 22,
+     "lateFinish": 24,
+     "slack": 6
+    },
+    {
+     "id": "fit-49",
+     "start": 0,
+     "finish": 9,
+     "lateStart": 38,
+     "lateFinish": 47,
+     "slack": 38
+    },
+    {
+     "id": "frame-16",
+     "start": 9,
+     "finish": 18,
+     "lateStart": 15,
+     "lateFinish": 24,
+     "slack": 6
+    },
+    {
+     "id": "wire-32",
+     "start": 18,
+     "finish": 27,
+     "lateStart": 58,
+     "lateFinish": 67,
+     "slack": 40
+    },
+    {
+     "id": "stock-54",
+     "start": 0,
+     "finish": 4,
+     "lateStart": 62,
+     "lateFinish": 66,
+     "slack": 62
+    },
+    {
+     "id": "dig-12",
+     "start": 9,
+     "finish": 17,
+     "lateStart": 26,
+     "lateFinish": 34,
+     "slack": 17
+    },
+    {
+     "id": "roof-22",
+     "start": 0,
+     "finish": 6,
+     "lateStart": 18,
+     "lateFinish": 24,
+     "slack": 18
+    },
+    {
+     "id": "roof-23",
+     "start": 18,
+     "finish": 23,
+     "lateStart": 24,
+     "lateFinish": 29,
+     "slack": 6
+    },
+    {
+     "id": "wire-31",
+     "start": 9,
+     "finish": 9,
+     "lateStart": 49,
+     "lateFinish": 49,
+     "slack": 40
+    },
+    {
+     "id": "survey-04",
+     "start": 0,
+     "finish": 7,
+     "lateStart": 42,
+     "lateFinish": 49,
+     "slack": 42
+    },
+    {
+     "id": "dig-07",
+     "start": 18,
+     "finish": 18,
+     "lateStart": 55,
+     "lateFinish": 55,
+     "slack": 37
+    },
+    {
+     "id": "frame-17",
+     "start": 24,
+     "finish": 30,
+     "lateStart": 57,
+     "lateFinish": 63,
+     "slack": 33
+    },
+    {
+     "id": "plumb-36",
+     "start": 18,
+     "finish": 27,
+     "lateStart": 49,
+     "lateFinish": 58,
+     "slack": 31
+    },
+    {
+     "id": "wire-29",
+     "start": 23,
+     "finish": 28,
+     "lateStart": 29,
+     "lateFinish": 34,
+     "slack": 6
+    },
+    {
+     "id": "plumb-37",
+     "start": 28,
+     "finish": 34,
+     "lateStart": 44,
+     "lateFinish": 50,
+     "slack": 16
+    },
+    {
+     "id": "plumb-33",
+     "start": 28,
+     "finish": 31,
+     "lateStart": 34,
+     "lateFinish": 37,
+     "slack": 6
+    },
+    {
+     "id": "survey-03",
+     "start": 7,
+     "finish": 11,
+     "lateStart": 54,
+     "lateFinish": 58,
+     "slack": 47
+    },
+    {
+     "id": "paint-44",
+     "start": 27,
+     "finish": 27,
+     "lateStart": 58,
+     "lateFinish": 58,
+     "slack": 31
+    },
+    {
+     "id": "frame-13",
+     "start": 16,
+     "finish": 22,
+     "lateStart": 27,
+     "lateFinish": 33,
+     "slack": 11
+    },
+    {
+     "id": "stock-52",
+     "start": 27,
+     "finish": 32,
+     "lateStart": 62,
+     "lateFinish": 67,
+     "slack": 35
+    },
+    {
+     "id": "paint-39",
+     "start": 0,
+     "finish": 1,
+     "lateStart": 46,
+     "lateFinish": 47,
+     "slack": 46
+    },
+    {
+     "id": "stock-55",
+     "start": 9,
+     "finish": 17,
+     "lateStart": 47,
+     "lateFinish": 55,
+     "slack": 38
+    },
+    {
+     "id": "frame-14",
+     "start": 24,
+     "finish": 30,
+     "lateStart": 24,
+     "lateFinish": 30,
+     "slack": 0
+    },
+    {
+     "id": "frame-19",
+     "start": 30,
+     "finish": 36,
+     "lateStart": 33,
+     "lateFinish": 39,
+     "slack": 3
+    },
+    {
+     "id": "roof-21",
+     "start": 30,
+     "finish": 32,
+     "lateStart": 30,
+     "lateFinish": 32,
+     "slack": 0
+    },
+    {
+     "id": "wire-27",
+     "start": 32,
+     "finish": 37,
+     "lateStart": 32,
+     "lateFinish": 37,
+     "slack": 0
+    },
+    {
+     "id": "plumb-35",
+     "start": 37,
+     "finish": 43,
+     "lateStart": 37,
+     "lateFinish": 43,
+     "slack": 0
+    },
+    {
+     "id": "plumb-34",
+     "start": 37,
+     "finish": 37,
+     "lateStart": 54,
+     "lateFinish": 54,
+     "slack": 17
+    },
+    {
+     "id": "roof-25",
+     "start": 36,
+     "finish": 39,
+     "lateStart": 64,
+     "lateFinish": 67,
+     "slack": 28
+    },
+    {
+     "id": "frame-18",
+     "start": 30,
+     "finish": 38,
+     "lateStart": 41,
+     "lateFinish": 49,
+     "slack": 11
+    },
+    {
+     "id": "roof-20",
+     "start": 38,
+     "finish": 39,
+     "lateStart": 49,
+     "lateFinish": 50,
+     "slack": 11
+    },
+    {
+     "id": "wire-26",
+     "start": 36,
+     "finish": 40,
+     "lateStart": 39,
+     "lateFinish": 43,
+     "slack": 3
+    },
+    {
+     "id": "plumb-38",
+     "start": 43,
+     "finish": 50,
+     "lateStart": 43,
+     "lateFinish": 50,
+     "slack": 0
+    },
+    {
+     "id": "paint-41",
+     "start": 50,
+     "finish": 50,
+     "lateStart": 54,
+     "lateFinish": 54,
+     "slack": 4
+    },
+    {
+     "id": "fit-48",
+     "start": 50,
+     "finish": 52,
+     "lateStart": 58,
+     "lateFinish": 60,
+     "slack": 8
+    },
+    {
+     "id": "paint-43",
+     "start": 50,
+     "finish": 53,
+     "lateStart": 55,
+     "lateFinish": 58,
+     "slack": 5
+    },
+    {
+     "id": "fit-47",
+     "start": 43,
+     "finish": 43,
+     "lateStart": 67,
+     "lateFinish": 67,
+     "slack": 24
+    },
+    {
+     "id": "paint-40",
+     "start": 50,
+     "finish": 54,
+     "lateStart": 50,
+     "lateFinish": 54,
+     "slack": 0
+    },
+    {
+     "id": "paint-42",
+     "start": 54,
+     "finish": 63,
+     "lateStart": 54,
+     "lateFinish": 63,
+     "slack": 0
+    },
+    {
+     "id": "fit-46",
+     "start": 63,
+     "finish": 67,
+     "lateStart": 63,
+     "lateFinish": 67,
+     "slack": 0
+    },
+    {
+     "id": "fit-51",
+     "start": 53,
+     "finish": 62,
+     "lateStart": 58,
+     "lateFinish": 67,
+     "slack": 5
+    },
+    {
+     "id": "stock-56",
+     "start": 52,
+     "finish": 58,
+     "lateStart": 60,
+     "lateFinish": 66,
+     "slack": 8
+    },
+    {
+     "id": "stock-58",
+     "start": 58,
+     "finish": 59,
+     "lateStart": 66,
+     "lateFinish": 67,
+     "slack": 8
+    },
+    {
+     "id": "fit-50",
+     "start": 0,
+     "finish": 9,
+     "lateStart": 58,
+     "lateFinish": 67,
+     "slack": 58
+    },
+    {
+     "id": "test-59",
+     "start": 0,
+     "finish": 9,
+     "lateStart": 58,
+     "lateFinish": 67,
+     "slack": 58
+    },
+    {
+     "id": "wire-30",
+     "start": 37,
+     "finish": 40,
+     "lateStart": 64,
+     "lateFinish": 67,
+     "slack": 27
+    },
+    {
+     "id": "stock-53",
+     "start": 0,
+     "finish": 4,
+     "lateStart": 51,
+     "lateFinish": 55,
+     "slack": 51
+    },
+    {
+     "id": "stock-57",
+     "start": 18,
+     "finish": 21,
+     "lateStart": 55,
+     "lateFinish": 58,
+     "slack": 37
+    },
+    {
+     "id": "test-61",
+     "start": 21,
+     "finish": 30,
+     "lateStart": 58,
+     "lateFinish": 67,
+     "slack": 37
+    },
+    {
+     "id": "test-62",
+     "start": 27,
+     "finish": 31,
+     "lateStart": 63,
+     "lateFinish": 67,
+     "slack": 36
+    },
+    {
+     "id": "test-60",
+     "start": 23,
+     "finish": 30,
+     "lateStart": 60,
+     "lateFinish": 67,
+     "slack": 37
+    },
+    {
+     "id": "test-63",
+     "start": 0,
+     "finish": 4,
+     "lateStart": 63,
+     "lateFinish": 67,
+     "slack": 63
+    },
+    {
+     "id": "final-a",
+     "start": 67,
+     "finish": 68,
+     "lateStart": 67,
+     "lateFinish": 68,
+     "slack": 0
+    },
+    {
+     "id": "final-b",
+     "start": 67,
+     "finish": 68,
+     "lateStart": 67,
+     "lateFinish": 68,
+     "slack": 0
+    },
+    {
+     "id": "final-c",
+     "start": 67,
+     "finish": 68,
+     "lateStart": 67,
+     "lateFinish": 68,
+     "slack": 0
+    },
+    {
+     "id": "sign-off",
+     "start": 68,
+     "finish": 68,
+     "lateStart": 68,
+     "lateFinish": 68,
+     "slack": 0
+    }
+   ],
+   "criticalPath": [
+    "survey-00",
+    "survey-02",
+    "dig-09",
+    "frame-14",
+    "roof-21",
+    "wire-27",
+    "plumb-35",
+    "plumb-38",
+    "paint-40",
+    "paint-42",
+    "fit-46",
+    "final-b"
+   ]
+  },
+  "crew": {
+   "makespan": 82,
+   "tasks": [
+    {
+     "id": "wire-28",
+     "start": 0,
+     "finish": 9
+    },
+    {
+     "id": "paint-45",
+     "start": 41,
+     "finish": 48
+    },
+    {
+     "id": "dig-11",
+     "start": 0,
+     "finish": 9
+    },
+    {
+     "id": "roof-24",
+     "start": 64,
+     "finish": 71
+    },
+    {
+     "id": "survey-00",
+     "start": 0,
+     "finish": 7
+    },
+    {
+     "id": "survey-01",
+     "start": 9,
+     "finish": 18
+    },
+    {
+     "id": "dig-08",
+     "start": 7,
+     "finish": 7
+    },
+    {
+     "id": "dig-10",
+     "start": 15,
+     "finish": 24
+    },
+    {
+     "id": "survey-02",
+     "start": 7,
+     "finish": 16
+    },
+    {
+     "id": "dig-09",
+     "start": 16,
+     "finish": 24
+    },
+    {
+     "id": "frame-15",
+     "start": 24,
+     "finish": 24
+    },
+    {
+     "id": "survey-05",
+     "start": 16,
+     "finish": 16
+    },
+    {
+     "id": "survey-06",
+     "start": 18,
+     "finish": 20
+    },
+    {
+     "id": "fit-49",
+     "start": 6,
+     "finish": 15
+    },
+    {
+     "id": "frame-16",
+     "start": 9,
+     "finish": 18
+    },
+    {
+     "id": "wire-32",
+     "start": 55,
+     "finish": 64
+    },
+    {
+     "id": "stock-54",
+     "start": 72,
+     "finish": 76
+    },
+    {
+     "id": "dig-12",
+     "start": 20,
+     "finish": 28
+    },
+    {
+     "id": "roof-22",
+     "start": 0,
+     "finish": 6
+    },
+    {
+     "id": "roof-23",
+     "start": 18,
+     "finish": 23
+    },
+    {
+     "id": "wire-31",
+     "start": 9,
+     "finish": 9
+    },
+    {
+     "id": "survey-04",
+     "start": 28,
+     "finish": 35
+    },
+    {
+     "id": "dig-07",
+     "start": 35,
+     "finish": 35
+    },
+    {
+     "id": "frame-17",
+     "start": 52,
+     "finish": 58
+    },
+    {
+     "id": "plumb-36",
+     "start": 41,
+     "finish": 50
+    },
+    {
+     "id": "wire-29",
+     "start": 23,
+     "finish": 28
+    },
+    {
+     "id": "plumb-37",
+     "start": 35,
+     "finish": 41
+    },
+    {
+     "id": "plumb-33",
+     "start": 28,
+     "finish": 31
+    },
+    {
+     "id": "survey-03",
+     "start": 48,
+     "finish": 52
+    },
+    {
+     "id": "paint-44",
+     "start": 52,
+     "finish": 52
+    },
+    {
+     "id": "frame-13",
+     "start": 24,
+     "finish": 30
+    },
+    {
+     "id": "stock-52",
+     "start": 73,
+     "finish": 78
+    },
+    {
+     "id": "paint-39",
+     "start": 39,
+     "finish": 40
+    },
+    {
+     "id": "stock-55",
+     "start": 40,
+     "finish": 48
+    },
+    {
+     "id": "frame-14",
+     "start": 24,
+     "finish": 30
+    },
+    {
+     "id": "frame-19",
+     "start": 30,
+     "finish": 36
+    },
+    {
+     "id": "roof-21",
+     "start": 30,
+     "finish": 32
+    },
+    {
+     "id": "wire-27",
+     "start": 32,
+     "finish": 37
+    },
+    {
+     "id": "plumb-35",
+     "start": 37,
+     "finish": 43
+    },
+    {
+     "id": "plumb-34",
+     "start": 37,
+     "finish": 37
+    },
+    {
+     "id": "roof-25",
+     "start": 78,
+     "finish": 81
+    },
+    {
+     "id": "frame-18",
+     "start": 31,
+     "finish": 39
+    },
+    {
+     "id": "roof-20",
+     "start": 40,
+     "finish": 41
+    },
+    {
+     "id": "wire-26",
+     "start": 36,
+     "finish": 40
+    },
+    {
+     "id": "plumb-38",
+     "start": 43,
+     "finish": 50
+    },
+    {
+     "id": "paint-41",
+     "start": 50,
+     "finish": 50
+    },
+    {
+     "id": "fit-48",
+     "start": 53,
+     "finish": 55
+    },
+    {
+     "id": "paint-43",
+     "start": 50,
+     "finish": 53
+    },
+    {
+     "id": "fit-47",
+     "start": 43,
+     "finish": 43
+    },
+    {
+     "id": "paint-40",
+     "start": 50,
+     "finish": 54
+    },
+    {
+     "id": "paint-42",
+     "start": 54,
+     "finish": 63
+    },
+    {
+     "id": "fit-46",
+     "start": 73,
+     "finish": 77
+    },
+    {
+     "id": "fit-51",
+     "start": 58,
+     "finish": 67
+    },
+    {
+     "id": "stock-56",
+     "start": 67,
+     "finish": 73
+    },
+    {
+     "id": "stock-58",
+     "start": 80,
+     "finish": 81
+    },
+    {
+     "id": "fit-50",
+     "start": 63,
+     "finish": 72
+    },
+    {
+     "id": "test-59",
+     "start": 64,
+     "finish": 73
+    },
+    {
+     "id": "wire-30",
+     "start": 78,
+     "finish": 81
+    },
+    {
+     "id": "stock-53",
+     "start": 48,
+     "finish": 52
+    },
+    {
+     "id": "stock-57",
+     "start": 52,
+     "finish": 55
+    },
+    {
+     "id": "test-61",
+     "start": 55,
+     "finish": 64
+    },
+    {
+     "id": "test-62",
+     "start": 76,
+     "finish": 80
+    },
+    {
+     "id": "test-60",
+     "start": 71,
+     "finish": 78
+    },
+    {
+     "id": "test-63",
+     "start": 77,
+     "finish": 81
+    },
+    {
+     "id": "final-a",
+     "start": 81,
+     "finish": 82
+    },
+    {
+     "id": "final-b",
+     "start": 81,
+     "finish": 82
+    },
+    {
+     "id": "final-c",
+     "start": 81,
+     "finish": 82
+    },
+    {
+     "id": "sign-off",
+     "start": 82,
+     "finish": 82
+    }
+   ]
+  },
+  "reduced": [
+   {
+    "id": "wire-28",
+    "duration": 9,
+    "deps": []
+   },
+   {
+    "id": "survey-01",
+    "duration": 9,
+    "deps": [
+     "survey-00"
+    ]
+   },
+   {
+    "id": "paint-45",
+    "duration": 7,
+    "deps": []
+   },
+   {
+    "id": "roof-23",
+    "duration": 5,
+    "deps": [
+     "roof-22",
+     "frame-16"
+    ]
+   },
+   {
+    "id": "dig-11",
+    "duration": 9,
+    "deps": []
+   },
+   {
+    "id": "roof-24",
+    "duration": 7,
+    "deps": []
+   },
+   {
+    "id": "survey-06",
+    "duration": 2,
+    "deps": [
+     "survey-01",
+     "survey-05"
+    ]
+   },
+   {
+    "id": "dig-07",
+    "duration": 0,
+    "deps": [
+     "survey-06",
+     "survey-04"
+    ]
+   },
+   {
+    "id": "dig-08",
+    "duration": 0,
+    "deps": [
+     "survey-00"
+    ]
+   },
+   {
+    "id": "dig-09",
+    "duration": 8,
+    "deps": [
+     "survey-02"
+    ]
+   },
+   {
+    "id": "roof-20",
+    "duration": 1,
+    "deps": [
+     "frame-18"
+    ]
+   },
+   {
+    "id": "frame-15",
+    "duration": 0,
+    "deps": [
+     "dig-09"
+    ]
+   },
+   {
+    "id": "plumb-35",
+    "duration": 6,
+    "deps": [
+     "plumb-33",
+     "wire-27"
+    ]
+   },
+   {
+    "id": "survey-05",
+    "duration": 0,
+    "deps": [
+     "survey-02"
+    ]
+   },
+   {
+    "id": "test-61",
+    "duration": 9,
+    "deps": [
+     "stock-57",
+     "survey-03"
+    ]
+   },
+   {
+    "id": "fit-48",
+    "duration": 2,
+    "deps": [
+     "paint-41",
+     "paint-44",
+     "paint-45",
+     "dig-07"
+    ]
+   },
+   {
+    "id": "survey-00",
+    "duration": 7,
+    "deps": []
+   },
+   {
+    "id": "frame-17",
+    "duration": 6,
+    "deps": [
+     "frame-15",
+     "dig-07",
+     "dig-12"
+    ]
+   },
+   {
+    "id": "dig-10",
+    "duration": 9,
+    "deps": [
+     "dig-08"
+    ]
+   },
+   {
+    "id": "stock-55",
+    "duration": 8,
+    "deps": [
+     "paint-39",
+     "fit-49"
+    ]
+   },
+   {
+    "id": "frame-19",
+    "duration": 6,
+    "deps": [
+     "frame-15",
+     "frame-13",
+     "frame-14"
+    ]
+   },
+   {
+    "id": "wire-32",
+    "duration": 9,
+    "deps": [
+     "frame-16"
+    ]
+   },
+   {
+    "id": "paint-41",
+    "duration": 0,
+    "deps": [
+     "plumb-34",
+     "plumb-38"
+    ]
+   },
+   {
+    "id": "survey-02",
+    "duration": 9,
+    "deps": [
+     "survey-00"
+    ]
+   },
+   {
+    "id": "fit-49",
+    "duration": 9,
+    "deps": []
+   },
+   {
+    "id": "paint-42",
+    "duration": 9,
+    "deps": [
+     "paint-40",
+     "paint-41"
+    ]
+   },
+   {
+    "id": "paint-43",
+    "duration": 3,
+    "deps": [
+     "paint-41"
+    ]
+   },
+   {
+    "id": "wire-27",
+    "duration": 5,
+    "deps": [
+     "roof-21",
+     "roof-22"
+    ]
+   },
+   {
+    "id": "frame-16",
+    "duration": 9,
+    "deps": [
+     "dig-11",
+     "dig-08"
+    ]
+   },
+   {
+    "id": "fit-46",
+    "duration": 4,
+    "deps": [
+     "paint-42",
+     "frame-17"
+    ]
+   },
+   {
+    "id": "stock-54",
+    "duration": 4,
+    "deps": []
+   },
+   {
+    "id": "plumb-37",
+    "duration": 6,
+    "deps": [
+     "wire-29"
+    ]
+   },
+   {
+    "id": "roof-21",
+    "duration": 2,
+    "deps": [
+     "frame-14"
+    ]
+   },
+   {
+    "id": "plumb-33",
+    "duration": 3,
+    "deps": [
+     "wire-29",
+     "wire-28",
+     "dig-12"
+    ]
+   },
+   {
+    "id": "plumb-34",
+    "duration": 0,
+    "deps": [
+     "wire-27",
+     "frame-13",
+     "roof-23"
+    ]
+   },
+   {
+    "id": "paint-44",
+    "duration": 0,
+    "deps": [
+     "plumb-36",
+     "survey-03",
+     "dig-09"
+    ]
+   },
+   {
+    "id": "plumb-36",
+    "duration": 9,
+    "deps": [
+     "survey-06",
+     "wire-28",
+     "wire-31",
+     "survey-04"
+    ]
+   },
+   {
+    "id": "dig-12",
+    "duration": 8,
+    "deps": [
+     "dig-08",
+     "dig-11"
+    ]
+   },
+   {
+    "id": "roof-25",
+    "duration": 3,
+    "deps": [
+     "frame-19",
+     "roof-21"
+    ]
+   },
+   {
+    "id": "roof-22",
+    "duration": 6,
+    "deps": []
+   },
+   {
+    "id": "wire-31",
+    "duration": 0,
+    "deps": [
+     "dig-11"
+    ]
+   },
+   {
+    "id": "plumb-38",
+    "duration": 7,
+    "deps": [
+     "wire-26",
+     "plumb-35"
+    ]
+   },
+   {
+    "id": "frame-18",
+    "duration": 8,
+    "deps": [
+     "frame-14"
+    ]
+   },
+   {
+    "id": "wire-26",
+    "duration": 4,
+    "deps": [
+     "frame-19"
+    ]
+   },
+   {
+    "id": "fit-47",
+    "duration": 0,
+    "deps": [
+     "plumb-35"
+    ]
+   },
+   {
+    "id": "survey-04",
+    "duration": 7,
+    "deps": []
+   },
+   {
+    "id": "wire-29",
+    "duration": 5,
+    "deps": [
+     "survey-05",
+     "roof-23"
+    ]
+   },
+   {
+    "id": "paint-40",
+    "duration": 4,
+    "deps": [
+     "plumb-38",
+     "plumb-37",
+     "roof-20"
+    ]
+   },
+   {
+    "id": "survey-03",
+    "duration": 4,
+    "deps": [
+     "survey-00"
+    ]
+   },
+   {
+    "id": "frame-13",
+    "duration": 6,
+    "deps": [
+     "dig-10"
+    ]
+   },
+   {
+    "id": "stock-58",
+    "duration": 1,
+    "deps": [
+     "stock-54",
+     "stock-56"
+    ]
+   },
+   {
+    "id": "fit-51",
+    "duration": 9,
+    "deps": [
+     "paint-43",
+     "paint-44",
+     "fit-49"
+    ]
+   },
+   {
+    "id": "stock-52",
+    "duration": 5,
+    "deps": [
+     "paint-44"
+    ]
+   },
+   {
+    "id": "test-62",
+    "duration": 4,
+    "deps": [
+     "stock-57",
+     "plumb-36"
+    ]
+   },
+   {
+    "id": "paint-39",
+    "duration": 1,
+    "deps": []
+   },
+   {
+    "id": "frame-14",
+    "duration": 6,
+    "deps": [
+     "survey-06",
+     "dig-09",
+     "dig-08"
+    ]
+   },
+   {
+    "id": "stock-56",
+    "duration": 6,
+    "deps": [
+     "fit-48"
+    ]
+   },
+   {
+    "id": "stock-57",
+    "duration": 3,
+    "deps": [
+     "stock-55",
+     "dig-07",
+     "stock-53"
+    ]
+   },
+   {
+    "id": "fit-50",
+    "duration": 9,
+    "deps": []
+   },
+   {
+    "id": "test-59",
+    "duration": 9,
+    "deps": []
+   },
+   {
+    "id": "test-60",
+    "duration": 7,
+    "deps": [
+     "roof-23",
+     "stock-53"
+    ]
+   },
+   {
+    "id": "wire-30",
+    "duration": 3,
+    "deps": [
+     "wire-27",
+     "wire-29",
+     "frame-19"
+    ]
+   },
+   {
+    "id": "stock-53",
+    "duration": 4,
+    "deps": []
+   },
+   {
+    "id": "test-63",
+    "duration": 4,
+    "deps": []
+   },
+   {
+    "id": "final-a",
+    "duration": 1,
+    "deps": [
+     "roof-24",
+     "test-61",
+     "wire-32",
+     "fit-46",
+     "roof-25",
+     "fit-47",
+     "stock-58",
+     "fit-51",
+     "stock-52",
+     "test-62",
+     "fit-50",
+     "test-59",
+     "test-60",
+     "wire-30",
+     "test-63"
+    ]
+   },
+   {
+    "id": "final-b",
+    "duration": 1,
+    "deps": [
+     "roof-24",
+     "test-61",
+     "wire-32",
+     "fit-46",
+     "roof-25",
+     "fit-47",
+     "stock-58",
+     "fit-51",
+     "stock-52",
+     "test-62",
+     "fit-50",
+     "test-59",
+     "test-60",
+     "wire-30",
+     "test-63"
+    ]
+   },
+   {
+    "id": "final-c",
+    "duration": 1,
+    "deps": [
+     "roof-24",
+     "test-61",
+     "wire-32",
+     "fit-46",
+     "roof-25",
+     "fit-47",
+     "stock-58",
+     "fit-51",
+     "stock-52",
+     "test-62",
+     "fit-50",
+     "test-59",
+     "test-60",
+     "wire-30",
+     "test-63"
+    ]
+   },
+   {
+    "id": "sign-off",
+    "duration": 0,
+    "deps": [
+     "final-a"
+    ]
+   }
+  ],
+  "onCalendar": {
+   "makespan": 68,
+   "finishDate": "2027-03-30",
+   "tasks": [
+    {
+     "id": "wire-28",
+     "start": 0,
+     "finish": 9,
+     "startDate": "2026-12-21",
+     "finishDate": "2027-01-05"
+    },
+    {
+     "id": "paint-45",
+     "start": 0,
+     "finish": 7,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-31"
+    },
+    {
+     "id": "dig-11",
+     "start": 0,
+     "finish": 9,
+     "startDate": "2026-12-21",
+     "finishDate": "2027-01-05"
+    },
+    {
+     "id": "roof-24",
+     "start": 0,
+     "finish": 7,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-31"
+    },
+    {
+     "id": "survey-00",
+     "start": 0,
+     "finish": 7,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-31"
+    },
+    {
+     "id": "survey-01",
+     "start": 7,
+     "finish": 16,
+     "startDate": "2027-01-04",
+     "finishDate": "2027-01-14"
+    },
+    {
+     "id": "dig-08",
+     "start": 7,
+     "finish": 7,
+     "startDate": "2027-01-04",
+     "finishDate": "2027-01-04"
+    },
+    {
+     "id": "dig-10",
+     "start": 7,
+     "finish": 16,
+     "startDate": "2027-01-04",
+     "finishDate": "2027-01-14"
+    },
+    {
+     "id": "survey-02",
+     "start": 7,
+     "finish": 16,
+     "startDate": "2027-01-04",
+     "finishDate": "2027-01-14"
+    },
+    {
+     "id": "dig-09",
+     "start": 16,
+     "finish": 24,
+     "startDate": "2027-01-15",
+     "finishDate": "2027-01-27"
+    },
+    {
+     "id": "frame-15",
+     "start": 24,
+     "finish": 24,
+     "startDate": "2027-01-28",
+     "finishDate": "2027-01-28"
+    },
+    {
+     "id": "survey-05",
+     "start": 16,
+     "finish": 16,
+     "startDate": "2027-01-15",
+     "finishDate": "2027-01-15"
+    },
+    {
+     "id": "survey-06",
+     "start": 16,
+     "finish": 18,
+     "startDate": "2027-01-15",
+     "finishDate": "2027-01-19"
+    },
+    {
+     "id": "fit-49",
+     "start": 0,
+     "finish": 9,
+     "startDate": "2026-12-21",
+     "finishDate": "2027-01-05"
+    },
+    {
+     "id": "frame-16",
+     "start": 9,
+     "finish": 18,
+     "startDate": "2027-01-06",
+     "finishDate": "2027-01-19"
+    },
+    {
+     "id": "wire-32",
+     "start": 18,
+     "finish": 27,
+     "startDate": "2027-01-20",
+     "finishDate": "2027-02-01"
+    },
+    {
+     "id": "stock-54",
+     "start": 0,
+     "finish": 4,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-28"
+    },
+    {
+     "id": "dig-12",
+     "start": 9,
+     "finish": 17,
+     "startDate": "2027-01-06",
+     "finishDate": "2027-01-15"
+    },
+    {
+     "id": "roof-22",
+     "start": 0,
+     "finish": 6,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-30"
+    },
+    {
+     "id": "roof-23",
+     "start": 18,
+     "finish": 23,
+     "startDate": "2027-01-20",
+     "finishDate": "2027-01-26"
+    },
+    {
+     "id": "wire-31",
+     "start": 9,
+     "finish": 9,
+     "startDate": "2027-01-06",
+     "finishDate": "2027-01-06"
+    },
+    {
+     "id": "survey-04",
+     "start": 0,
+     "finish": 7,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-31"
+    },
+    {
+     "id": "dig-07",
+     "start": 18,
+     "finish": 18,
+     "startDate": "2027-01-20",
+     "finishDate": "2027-01-20"
+    },
+    {
+     "id": "frame-17",
+     "start": 24,
+     "finish": 30,
+     "startDate": "2027-01-28",
+     "finishDate": "2027-02-04"
+    },
+    {
+     "id": "plumb-36",
+     "start": 18,
+     "finish": 27,
+     "startDate": "2027-01-20",
+     "finishDate": "2027-02-01"
+    },
+    {
+     "id": "wire-29",
+     "start": 23,
+     "finish": 28,
+     "startDate": "2027-01-27",
+     "finishDate": "2027-02-02"
+    },
+    {
+     "id": "plumb-37",
+     "start": 28,
+     "finish": 34,
+     "startDate": "2027-02-03",
+     "finishDate": "2027-02-10"
+    },
+    {
+     "id": "plumb-33",
+     "start": 28,
+     "finish": 31,
+     "startDate": "2027-02-03",
+     "finishDate": "2027-02-05"
+    },
+    {
+     "id": "survey-03",
+     "start": 7,
+     "finish": 11,
+     "startDate": "2027-01-04",
+     "finishDate": "2027-01-07"
+    },
+    {
+     "id": "paint-44",
+     "start": 27,
+     "finish": 27,
+     "startDate": "2027-02-02",
+     "finishDate": "2027-02-02"
+    },
+    {
+     "id": "frame-13",
+     "start": 16,
+     "finish": 22,
+     "startDate": "2027-01-15",
+     "finishDate": "2027-01-25"
+    },
+    {
+     "id": "stock-52",
+     "start": 27,
+     "finish": 32,
+     "startDate": "2027-02-02",
+     "finishDate": "2027-02-08"
+    },
+    {
+     "id": "paint-39",
+     "start": 0,
+     "finish": 1,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-21"
+    },
+    {
+     "id": "stock-55",
+     "start": 9,
+     "finish": 17,
+     "startDate": "2027-01-06",
+     "finishDate": "2027-01-15"
+    },
+    {
+     "id": "frame-14",
+     "start": 24,
+     "finish": 30,
+     "startDate": "2027-01-28",
+     "finishDate": "2027-02-04"
+    },
+    {
+     "id": "frame-19",
+     "start": 30,
+     "finish": 36,
+     "startDate": "2027-02-05",
+     "finishDate": "2027-02-12"
+    },
+    {
+     "id": "roof-21",
+     "start": 30,
+     "finish": 32,
+     "startDate": "2027-02-05",
+     "finishDate": "2027-02-08"
+    },
+    {
+     "id": "wire-27",
+     "start": 32,
+     "finish": 37,
+     "startDate": "2027-02-09",
+     "finishDate": "2027-02-15"
+    },
+    {
+     "id": "plumb-35",
+     "start": 37,
+     "finish": 43,
+     "startDate": "2027-02-16",
+     "finishDate": "2027-02-23"
+    },
+    {
+     "id": "plumb-34",
+     "start": 37,
+     "finish": 37,
+     "startDate": "2027-02-16",
+     "finishDate": "2027-02-16"
+    },
+    {
+     "id": "roof-25",
+     "start": 36,
+     "finish": 39,
+     "startDate": "2027-02-15",
+     "finishDate": "2027-02-17"
+    },
+    {
+     "id": "frame-18",
+     "start": 30,
+     "finish": 38,
+     "startDate": "2027-02-05",
+     "finishDate": "2027-02-16"
+    },
+    {
+     "id": "roof-20",
+     "start": 38,
+     "finish": 39,
+     "startDate": "2027-02-17",
+     "finishDate": "2027-02-17"
+    },
+    {
+     "id": "wire-26",
+     "start": 36,
+     "finish": 40,
+     "startDate": "2027-02-15",
+     "finishDate": "2027-02-18"
+    },
+    {
+     "id": "plumb-38",
+     "start": 43,
+     "finish": 50,
+     "startDate": "2027-02-24",
+     "finishDate": "2027-03-04"
+    },
+    {
+     "id": "paint-41",
+     "start": 50,
+     "finish": 50,
+     "startDate": "2027-03-05",
+     "finishDate": "2027-03-05"
+    },
+    {
+     "id": "fit-48",
+     "start": 50,
+     "finish": 52,
+     "startDate": "2027-03-05",
+     "finishDate": "2027-03-08"
+    },
+    {
+     "id": "paint-43",
+     "start": 50,
+     "finish": 53,
+     "startDate": "2027-03-05",
+     "finishDate": "2027-03-09"
+    },
+    {
+     "id": "fit-47",
+     "start": 43,
+     "finish": 43,
+     "startDate": "2027-02-24",
+     "finishDate": "2027-02-24"
+    },
+    {
+     "id": "paint-40",
+     "start": 50,
+     "finish": 54,
+     "startDate": "2027-03-05",
+     "finishDate": "2027-03-10"
+    },
+    {
+     "id": "paint-42",
+     "start": 54,
+     "finish": 63,
+     "startDate": "2027-03-11",
+     "finishDate": "2027-03-23"
+    },
+    {
+     "id": "fit-46",
+     "start": 63,
+     "finish": 67,
+     "startDate": "2027-03-24",
+     "finishDate": "2027-03-29"
+    },
+    {
+     "id": "fit-51",
+     "start": 53,
+     "finish": 62,
+     "startDate": "2027-03-10",
+     "finishDate": "2027-03-22"
+    },
+    {
+     "id": "stock-56",
+     "start": 52,
+     "finish": 58,
+     "startDate": "2027-03-09",
+     "finishDate": "2027-03-16"
+    },
+    {
+     "id": "stock-58",
+     "start": 58,
+     "finish": 59,
+     "startDate": "2027-03-17",
+     "finishDate": "2027-03-17"
+    },
+    {
+     "id": "fit-50",
+     "start": 0,
+     "finish": 9,
+     "startDate": "2026-12-21",
+     "finishDate": "2027-01-05"
+    },
+    {
+     "id": "test-59",
+     "start": 0,
+     "finish": 9,
+     "startDate": "2026-12-21",
+     "finishDate": "2027-01-05"
+    },
+    {
+     "id": "wire-30",
+     "start": 37,
+     "finish": 40,
+     "startDate": "2027-02-16",
+     "finishDate": "2027-02-18"
+    },
+    {
+     "id": "stock-53",
+     "start": 0,
+     "finish": 4,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-28"
+    },
+    {
+     "id": "stock-57",
+     "start": 18,
+     "finish": 21,
+     "startDate": "2027-01-20",
+     "finishDate": "2027-01-22"
+    },
+    {
+     "id": "test-61",
+     "start": 21,
+     "finish": 30,
+     "startDate": "2027-01-25",
+     "finishDate": "2027-02-04"
+    },
+    {
+     "id": "test-62",
+     "start": 27,
+     "finish": 31,
+     "startDate": "2027-02-02",
+     "finishDate": "2027-02-05"
+    },
+    {
+     "id": "test-60",
+     "start": 23,
+     "finish": 30,
+     "startDate": "2027-01-27",
+     "finishDate": "2027-02-04"
+    },
+    {
+     "id": "test-63",
+     "start": 0,
+     "finish": 4,
+     "startDate": "2026-12-21",
+     "finishDate": "2026-12-28"
+    },
+    {
+     "id": "final-a",
+     "start": 67,
+     "finish": 68,
+     "startDate": "2027-03-30",
+     "finishDate": "2027-03-30"
+    },
+    {
+     "id": "final-b",
+     "start": 67,
+     "finish": 68,
+     "startDate": "2027-03-30",
+     "finishDate": "2027-03-30"
+    },
+    {
+     "id": "final-c",
+     "start": 67,
+     "finish": 68,
+     "startDate": "2027-03-30",
+     "finishDate": "2027-03-30"
+    },
+    {
+     "id": "sign-off",
+     "start": 68,
+     "finish": 68,
+     "startDate": "2027-03-31",
+     "finishDate": "2027-03-31"
+    }
+   ]
+  },
+  "rescheduled": {
+   "makespan": 70,
+   "slip": 2,
+   "moved": [
+    "wire-28",
+    "paint-45",
+    "dig-11",
+    "roof-24",
+    "survey-00",
+    "survey-01",
+    "dig-08",
+    "dig-10",
+    "survey-02",
+    "dig-09",
+    "frame-15",
+    "survey-05",
+    "survey-06",
+    "fit-49",
+    "frame-16",
+    "wire-32",
+    "dig-12",
+    "roof-22",
+    "roof-23",
+    "wire-31",
+    "survey-04",
+    "dig-07",
+    "frame-17",
+    "plumb-36",
+    "wire-29",
+    "plumb-37",
+    "plumb-33",
+    "survey-03",
+    "paint-44",
+    "frame-13",
+    "stock-52",
+    "stock-55",
+    "frame-14",
+    "frame-19",
+    "roof-21",
+    "wire-27",
+    "plumb-35",
+    "plumb-34",
+    "roof-25",
+    "frame-18",
+    "roof-20",
+    "wire-26",
+    "plumb-38",
+    "paint-41",
+    "fit-48",
+    "paint-43",
+    "fit-47",
+    "paint-40",
+    "paint-42",
+    "fit-46",
+    "fit-51",
+    "stock-56",
+    "stock-58",
+    "fit-50",
+    "test-59",
+    "wire-30",
+    "stock-53",
+    "stock-57",
+    "test-61",
+    "test-62",
+    "test-60",
+    "test-63",
+    "final-a",
+    "final-b",
+    "final-c",
+    "sign-off"
+   ],
+   "tasks": [
+    {
+     "id": "wire-28",
+     "status": "done",
+     "start": 0,
+     "finish": 10
+    },
+    {
+     "id": "paint-45",
+     "status": "done",
+     "start": 0,
+     "finish": 8
+    },
+    {
+     "id": "dig-11",
+     "status": "done",
+     "start": 0,
+     "finish": 10
+    },
+    {
+     "id": "roof-24",
+     "status": "done",
+     "start": 0,
+     "finish": 8
+    },
+    {
+     "id": "survey-00",
+     "status": "done",
+     "start": 0,
+     "finish": 8
+    },
+    {
+     "id": "survey-01",
+     "status": "running",
+     "start": 8,
+     "finish": 20
+    },
+    {
+     "id": "dig-08",
+     "status": "done",
+     "start": 8,
+     "finish": 9
+    },
+    {
+     "id": "dig-10",
+     "status": "running",
+     "start": 9,
+     "finish": 21
+    },
+    {
+     "id": "survey-02",
+     "status": "done",
+     "start": 8,
+     "finish": 18
+    },
+    {
+     "id": "dig-09",
+     "status": "pending",
+     "start": 18,
+     "finish": 26
+    },
+    {
+     "id": "frame-15",
+     "status": "pending",
+     "start": 26,
+     "finish": 26
+    },
+    {
+     "id": "survey-05",
+     "status": "pending",
+     "start": 18,
+     "finish": 18
+    },
+    {
+     "id": "survey-06",
+     "status": "pending",
+     "start": 20,
+     "finish": 22
+    },
+    {
+     "id": "fit-49",
+     "status": "done",
+     "start": 0,
+     "finish": 12
+    },
+    {
+     "id": "frame-16",
+     "status": "running",
+     "start": 10,
+     "finish": 22
+    },
+    {
+     "id": "wire-32",
+     "status": "pending",
+     "start": 22,
+     "finish": 31
+    },
+    {
+     "id": "stock-54",
+     "status": "done",
+     "start": 0,
+     "finish": 4
+    },
+    {
+     "id": "dig-12",
+     "status": "done",
+     "start": 10,
+     "finish": 18
+    },
+    {
+     "id": "roof-22",
+     "status": "done",
+     "start": 0,
+     "finish": 9
+    },
+    {
+     "id": "roof-23",
+     "status": "pending",
+     "start": 22,
+     "finish": 27
+    },
+    {
+     "id": "wire-31",
+     "status": "done",
+     "start": 10,
+     "finish": 10
+    },
+    {
+     "id": "survey-04",
+     "status": "done",
+     "start": 0,
+     "finish": 9
+    },
+    {
+     "id": "dig-07",
+     "status": "pending",
+     "start": 22,
+     "finish": 22
+    },
+    {
+     "id": "frame-17",
+     "status": "pending",
+     "start": 26,
+     "finish": 32
+    },
+    {
+     "id": "plumb-36",
+     "status": "pending",
+     "start": 22,
+     "finish": 31
+    },
+    {
+     "id": "wire-29",
+     "status": "pending",
+     "start": 27,
+     "finish": 32
+    },
+    {
+     "id": "plumb-37",
+     "status": "pending",
+     "start": 32,
+     "finish": 38
+    },
+    {
+     "id": "plumb-33",
+     "status": "pending",
+     "start": 32,
+     "finish": 35
+    },
+    {
+     "id": "survey-03",
+     "status": "done",
+     "start": 8,
+     "finish": 15
+    },
+    {
+     "id": "paint-44",
+     "status": "pending",
+     "start": 31,
+     "finish": 31
+    },
+    {
+     "id": "frame-13",
+     "status": "pending",
+     "start": 21,
+     "finish": 27
+    },
+    {
+     "id": "stock-52",
+     "status": "pending",
+     "start": 31,
+     "finish": 36
+    },
+    {
+     "id": "paint-39",
+     "status": "done",
+     "start": 0,
+     "finish": 1
+    },
+    {
+     "id": "stock-55",
+     "status": "running",
+     "start": 12,
+     "finish": 22
+    },
+    {
+     "id": "frame-14",
+     "status": "pending",
+     "start": 26,
+     "finish": 32
+    },
+    {
+     "id": "frame-19",
+     "status": "pending",
+     "start": 32,
+     "finish": 38
+    },
+    {
+     "id": "roof-21",
+     "status": "pending",
+     "start": 32,
+     "finish": 34
+    },
+    {
+     "id": "wire-27",
+     "status": "pending",
+     "start": 34,
+     "finish": 39
+    },
+    {
+     "id": "plumb-35",
+     "status": "pending",
+     "start": 39,
+     "finish": 45
+    },
+    {
+     "id": "plumb-34",
+     "status": "pending",
+     "start": 39,
+     "finish": 39
+    },
+    {
+     "id": "roof-25",
+     "status": "pending",
+     "start": 38,
+     "finish": 41
+    },
+    {
+     "id": "frame-18",
+     "status": "pending",
+     "start": 32,
+     "finish": 40
+    },
+    {
+     "id": "roof-20",
+     "status": "pending",
+     "start": 40,
+     "finish": 41
+    },
+    {
+     "id": "wire-26",
+     "status": "pending",
+     "start": 38,
+     "finish": 42
+    },
+    {
+     "id": "plumb-38",
+     "status": "pending",
+     "start": 45,
+     "finish": 52
+    },
+    {
+     "id": "paint-41",
+     "status": "pending",
+     "start": 52,
+     "finish": 52
+    },
+    {
+     "id": "fit-48",
+     "status": "pending",
+     "start": 52,
+     "finish": 54
+    },
+    {
+     "id": "paint-43",
+     "status": "pending",
+     "start": 52,
+     "finish": 55
+    },
+    {
+     "id": "fit-47",
+     "status": "pending",
+     "start": 45,
+     "finish": 45
+    },
+    {
+     "id": "paint-40",
+     "status": "pending",
+     "start": 52,
+     "finish": 56
+    },
+    {
+     "id": "paint-42",
+     "status": "pending",
+     "start": 56,
+     "finish": 65
+    },
+    {
+     "id": "fit-46",
+     "status": "pending",
+     "start": 65,
+     "finish": 69
+    },
+    {
+     "id": "fit-51",
+     "status": "pending",
+     "start": 55,
+     "finish": 64
+    },
+    {
+     "id": "stock-56",
+     "status": "pending",
+     "start": 54,
+     "finish": 60
+    },
+    {
+     "id": "stock-58",
+     "status": "pending",
+     "start": 60,
+     "finish": 61
+    },
+    {
+     "id": "fit-50",
+     "status": "done",
+     "start": 0,
+     "finish": 11
+    },
+    {
+     "id": "test-59",
+     "status": "done",
+     "start": 0,
+     "finish": 11
+    },
+    {
+     "id": "wire-30",
+     "status": "pending",
+     "start": 39,
+     "finish": 42
+    },
+    {
+     "id": "stock-53",
+     "status": "done",
+     "start": 0,
+     "finish": 7
+    },
+    {
+     "id": "stock-57",
+     "status": "pending",
+     "start": 22,
+     "finish": 25
+    },
+    {
+     "id": "test-61",
+     "status": "pending",
+     "start": 25,
+     "finish": 34
+    },
+    {
+     "id": "test-62",
+     "status": "pending",
+     "start": 31,
+     "finish": 35
+    },
+    {
+     "id": "test-60",
+     "status": "pending",
+     "start": 27,
+     "finish": 34
+    },
+    {
+     "id": "test-63",
+     "status": "done",
+     "start": 0,
+     "finish": 6
+    },
+    {
+     "id": "final-a",
+     "status": "pending",
+     "start": 69,
+     "finish": 70
+    },
+    {
+     "id": "final-b",
+     "status": "pending",
+     "start": 69,
+     "finish": 70
+    },
+    {
+     "id": "final-c",
+     "status": "pending",
+     "start": 69,
+     "finish": 70
+    },
+    {
+     "id": "sign-off",
+     "status": "pending",
+     "start": 70,
+     "finish": 70
+    }
+   ]
+  }
+ }
+}

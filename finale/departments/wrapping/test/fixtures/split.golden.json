@@ -1,0 +1,1060 @@
+{
+ "boxTypes": [
+  {
+   "name": "tiny",
+   "length": 120,
+   "width": 80,
+   "height": 60,
+   "reinforced": false
+  },
+  {
+   "name": "small",
+   "length": 250,
+   "width": 150,
+   "height": 100,
+   "reinforced": false
+  },
+  {
+   "name": "medium",
+   "length": 350,
+   "width": 250,
+   "height": 200,
+   "reinforced": false
+  },
+  {
+   "name": "crate",
+   "length": 450,
+   "width": 350,
+   "height": 250,
+   "reinforced": true
+  },
+  {
+   "name": "Crate",
+   "length": 350,
+   "width": 450,
+   "height": 250,
+   "reinforced": true
+  }
+ ],
+ "orders": [
+  {
+   "recipient": "order-1",
+   "gifts": [
+    {
+     "id": "o1g1",
+     "length": 89,
+     "width": 27,
+     "height": 35,
+     "weight": 77,
+     "fragile": false
+    },
+    {
+     "id": "o1g2",
+     "length": 84,
+     "width": 40,
+     "height": 47,
+     "weight": 176,
+     "fragile": false
+    },
+    {
+     "id": "o1g3",
+     "length": 86,
+     "width": 51,
+     "height": 10,
+     "weight": 336,
+     "fragile": false
+    },
+    {
+     "id": "o1g4",
+     "length": 101,
+     "width": 31,
+     "height": 40,
+     "weight": 512,
+     "fragile": true
+    },
+    {
+     "id": "o1g5",
+     "length": 16,
+     "width": 59,
+     "height": 18,
+     "weight": 205,
+     "fragile": true
+    },
+    {
+     "id": "o1g6",
+     "length": 60,
+     "width": 70,
+     "height": 20,
+     "weight": 75,
+     "fragile": false
+    }
+   ]
+  },
+  {
+   "recipient": "order-2",
+   "gifts": [
+    {
+     "id": "o2g1",
+     "length": 297,
+     "width": 76,
+     "height": 70,
+     "weight": 1919,
+     "fragile": false
+    },
+    {
+     "id": "o2g2",
+     "length": 173,
+     "width": 167,
+     "height": 105,
+     "weight": 1418,
+     "fragile": false
+    },
+    {
+     "id": "o2g3",
+     "length": 243,
+     "width": 134,
+     "height": 21,
+     "weight": 784,
+     "fragile": false
+    },
+    {
+     "id": "o2g4",
+     "length": 105,
+     "width": 59,
+     "height": 129,
+     "weight": 2197,
+     "fragile": true
+    },
+    {
+     "id": "o2g5",
+     "length": 237,
+     "width": 83,
+     "height": 106,
+     "weight": 5320,
+     "fragile": false
+    },
+    {
+     "id": "o2g6",
+     "length": 106,
+     "width": 189,
+     "height": 26,
+     "weight": 2101,
+     "fragile": true
+    },
+    {
+     "id": "o2g7",
+     "length": 263,
+     "width": 174,
+     "height": 95,
+     "weight": 1561,
+     "fragile": false
+    },
+    {
+     "id": "o2g8",
+     "length": 116,
+     "width": 120,
+     "height": 40,
+     "weight": 1699,
+     "fragile": true
+    },
+    {
+     "id": "o2g9",
+     "length": 385,
+     "width": 167,
+     "height": 104,
+     "weight": 259,
+     "fragile": true
+    }
+   ]
+  },
+  {
+   "recipient": "order-3",
+   "gifts": [
+    {
+     "id": "o3g1",
+     "length": 223,
+     "width": 157,
+     "height": 33,
+     "weight": 2054,
+     "fragile": false
+    },
+    {
+     "id": "o3g2",
+     "length": 134,
+     "width": 98,
+     "height": 26,
+     "weight": 2024,
+     "fragile": false
+    },
+    {
+     "id": "o3g3",
+     "length": 53,
+     "width": 169,
+     "height": 33,
+     "weight": 1828,
+     "fragile": true
+    },
+    {
+     "id": "o3g4",
+     "length": 66,
+     "width": 92,
+     "height": 106,
+     "weight": 1515,
+     "fragile": true
+    },
+    {
+     "id": "o3g5",
+     "length": 296,
+     "width": 139,
+     "height": 79,
+     "weight": 133,
+     "fragile": false
+    },
+    {
+     "id": "o3g6",
+     "length": 45,
+     "width": 54,
+     "height": 63,
+     "weight": 1431,
+     "fragile": false
+    },
+    {
+     "id": "o3g7",
+     "length": 266,
+     "width": 162,
+     "height": 57,
+     "weight": 5681,
+     "fragile": true
+    },
+    {
+     "id": "o3g8",
+     "length": 272,
+     "width": 107,
+     "height": 25,
+     "weight": 1310,
+     "fragile": true
+    },
+    {
+     "id": "o3g9",
+     "length": 242,
+     "width": 195,
+     "height": 43,
+     "weight": 1781,
+     "fragile": true
+    },
+    {
+     "id": "o3g10",
+     "length": 239,
+     "width": 30,
+     "height": 106,
+     "weight": 632,
+     "fragile": true
+    },
+    {
+     "id": "o3g11",
+     "length": 251,
+     "width": 126,
+     "height": 99,
+     "weight": 966,
+     "fragile": false
+    },
+    {
+     "id": "o3g12",
+     "length": 67,
+     "width": 93,
+     "height": 84,
+     "weight": 7437,
+     "fragile": false
+    },
+    {
+     "id": "o3g13",
+     "length": 140,
+     "width": 115,
+     "height": 66,
+     "weight": 985,
+     "fragile": false
+    },
+    {
+     "id": "o3g14",
+     "length": 133,
+     "width": 71,
+     "height": 123,
+     "weight": 6467,
+     "fragile": false
+    },
+    {
+     "id": "o3g15",
+     "length": 75,
+     "width": 199,
+     "height": 30,
+     "weight": 892,
+     "fragile": true
+    },
+    {
+     "id": "o3g16",
+     "length": 296,
+     "width": 97,
+     "height": 24,
+     "weight": 1528,
+     "fragile": false
+    }
+   ]
+  },
+  {
+   "recipient": "order-4",
+   "gifts": [
+    {
+     "id": "o4g1",
+     "length": 36,
+     "width": 25,
+     "height": 45,
+     "weight": 673,
+     "fragile": false
+    },
+    {
+     "id": "o4g2",
+     "length": 25,
+     "width": 53,
+     "height": 30,
+     "weight": 230,
+     "fragile": true
+    },
+    {
+     "id": "o4g3",
+     "length": 61,
+     "width": 70,
+     "height": 31,
+     "weight": 143,
+     "fragile": true
+    },
+    {
+     "id": "o4g4",
+     "length": 106,
+     "width": 26,
+     "height": 42,
+     "weight": 514,
+     "fragile": false
+    },
+    {
+     "id": "o4g5",
+     "length": 15,
+     "width": 39,
+     "height": 47,
+     "weight": 20,
+     "fragile": false
+    }
+   ]
+  },
+  {
+   "recipient": "order-5",
+   "gifts": [
+    {
+     "id": "o5g1",
+     "length": 155,
+     "width": 84,
+     "height": 106,
+     "weight": 629,
+     "fragile": false
+    },
+    {
+     "id": "o5g2",
+     "length": 373,
+     "width": 169,
+     "height": 84,
+     "weight": 2153,
+     "fragile": false
+    },
+    {
+     "id": "o5g3",
+     "length": 61,
+     "width": 48,
+     "height": 85,
+     "weight": 1195,
+     "fragile": false
+    },
+    {
+     "id": "o5g4",
+     "length": 41,
+     "width": 125,
+     "height": 148,
+     "weight": 376,
+     "fragile": false
+    },
+    {
+     "id": "o5g5",
+     "length": 283,
+     "width": 180,
+     "height": 80,
+     "weight": 8046,
+     "fragile": false
+    },
+    {
+     "id": "o5g6",
+     "length": 221,
+     "width": 40,
+     "height": 97,
+     "weight": 2124,
+     "fragile": false
+    },
+    {
+     "id": "o5g7",
+     "length": 480,
+     "width": 128,
+     "height": 123,
+     "weight": 1334,
+     "fragile": false
+    },
+    {
+     "id": "o5g8",
+     "length": 184,
+     "width": 95,
+     "height": 40,
+     "weight": 887,
+     "fragile": true
+    },
+    {
+     "id": "o5g9",
+     "length": 140,
+     "width": 162,
+     "height": 80,
+     "weight": 560,
+     "fragile": false
+    },
+    {
+     "id": "o5g10",
+     "length": 249,
+     "width": 108,
+     "height": 35,
+     "weight": 1971,
+     "fragile": true
+    },
+    {
+     "id": "o5g11",
+     "length": 185,
+     "width": 155,
+     "height": 86,
+     "weight": 1890,
+     "fragile": false
+    }
+   ]
+  },
+  {
+   "recipient": "order-6",
+   "gifts": [
+    {
+     "id": "o6g1",
+     "length": 301,
+     "width": 79,
+     "height": 127,
+     "weight": 1458,
+     "fragile": true
+    },
+    {
+     "id": "o6g2",
+     "length": 75,
+     "width": 131,
+     "height": 91,
+     "weight": 563,
+     "fragile": true
+    },
+    {
+     "id": "o6g3",
+     "length": 139,
+     "width": 137,
+     "height": 63,
+     "weight": 574,
+     "fragile": false
+    },
+    {
+     "id": "o6g4",
+     "length": 237,
+     "width": 105,
+     "height": 102,
+     "weight": 603,
+     "fragile": false
+    },
+    {
+     "id": "o6g5",
+     "length": 44,
+     "width": 127,
+     "height": 20,
+     "weight": 8401,
+     "fragile": false
+    },
+    {
+     "id": "o6g6",
+     "length": 170,
+     "width": 178,
+     "height": 50,
+     "weight": 1392,
+     "fragile": true
+    },
+    {
+     "id": "o6g7",
+     "length": 133,
+     "width": 40,
+     "height": 146,
+     "weight": 1745,
+     "fragile": false
+    },
+    {
+     "id": "o6g8",
+     "length": 173,
+     "width": 92,
+     "height": 64,
+     "weight": 2012,
+     "fragile": false
+    }
+   ]
+  },
+  {
+   "recipient": "order-7",
+   "gifts": [
+    {
+     "id": "o7g1",
+     "length": 88,
+     "width": 18,
+     "height": 14,
+     "weight": 586,
+     "fragile": false
+    },
+    {
+     "id": "o7g2",
+     "length": 79,
+     "width": 43,
+     "height": 29,
+     "weight": 283,
+     "fragile": false
+    }
+   ]
+  },
+  {
+   "recipient": "order-8",
+   "gifts": [
+    {
+     "id": "o8g1",
+     "length": 338,
+     "width": 133,
+     "height": 135,
+     "weight": 1503,
+     "fragile": false
+    },
+    {
+     "id": "o8g2",
+     "length": 508,
+     "width": 162,
+     "height": 130,
+     "weight": 638,
+     "fragile": true
+    },
+    {
+     "id": "o8g3",
+     "length": 116,
+     "width": 114,
+     "height": 117,
+     "weight": 1830,
+     "fragile": true
+    },
+    {
+     "id": "o8g4",
+     "length": 256,
+     "width": 105,
+     "height": 51,
+     "weight": 90,
+     "fragile": false
+    },
+    {
+     "id": "o8g5",
+     "length": 56,
+     "width": 191,
+     "height": 65,
+     "weight": 799,
+     "fragile": false
+    },
+    {
+     "id": "o8g6",
+     "length": 48,
+     "width": 32,
+     "height": 25,
+     "weight": 960,
+     "fragile": true
+    },
+    {
+     "id": "o8g7",
+     "length": 178,
+     "width": 192,
+     "height": 69,
+     "weight": 1870,
+     "fragile": false
+    },
+    {
+     "id": "o8g8",
+     "length": 181,
+     "width": 132,
+     "height": 148,
+     "weight": 2166,
+     "fragile": true
+    },
+    {
+     "id": "o8g9",
+     "length": 93,
+     "width": 65,
+     "height": 100,
+     "weight": 7296,
+     "fragile": false
+    },
+    {
+     "id": "o8g10",
+     "length": 105,
+     "width": 131,
+     "height": 74,
+     "weight": 1610,
+     "fragile": false
+    },
+    {
+     "id": "o8g11",
+     "length": 240,
+     "width": 151,
+     "height": 21,
+     "weight": 637,
+     "fragile": false
+    },
+    {
+     "id": "o8g12",
+     "length": 290,
+     "width": 72,
+     "height": 109,
+     "weight": 1038,
+     "fragile": false
+    },
+    {
+     "id": "o8g13",
+     "length": 144,
+     "width": 121,
+     "height": 107,
+     "weight": 875,
+     "fragile": false
+    },
+    {
+     "id": "o8g14",
+     "length": 135,
+     "width": 161,
+     "height": 94,
+     "weight": 8412,
+     "fragile": true
+    },
+    {
+     "id": "o8g15",
+     "length": 246,
+     "width": 197,
+     "height": 59,
+     "weight": 6990,
+     "fragile": false
+    },
+    {
+     "id": "o8g16",
+     "length": 106,
+     "width": 84,
+     "height": 123,
+     "weight": 1052,
+     "fragile": false
+    }
+   ]
+  },
+  {
+   "recipient": "order-9",
+   "gifts": [
+    {
+     "id": "o9g1",
+     "length": 159,
+     "width": 157,
+     "height": 100,
+     "weight": 1556,
+     "fragile": false
+    },
+    {
+     "id": "o9g2",
+     "length": 145,
+     "width": 184,
+     "height": 105,
+     "weight": 8886,
+     "fragile": false
+    },
+    {
+     "id": "o9g3",
+     "length": 286,
+     "width": 127,
+     "height": 36,
+     "weight": 5259,
+     "fragile": false
+    },
+    {
+     "id": "o9g4",
+     "length": 89,
+     "width": 42,
+     "height": 74,
+     "weight": 1412,
+     "fragile": false
+    },
+    {
+     "id": "o9g5",
+     "length": 392,
+     "width": 115,
+     "height": 44,
+     "weight": 1509,
+     "fragile": false
+    },
+    {
+     "id": "o9g6",
+     "length": 46,
+     "width": 92,
+     "height": 125,
+     "weight": 317,
+     "fragile": false
+    },
+    {
+     "id": "o9g7",
+     "length": 227,
+     "width": 45,
+     "height": 76,
+     "weight": 1123,
+     "fragile": false
+    },
+    {
+     "id": "o9g8",
+     "length": 130,
+     "width": 85,
+     "height": 112,
+     "weight": 1767,
+     "fragile": false
+    },
+    {
+     "id": "o9g9",
+     "length": 522,
+     "width": 55,
+     "height": 93,
+     "weight": 370,
+     "fragile": false
+    },
+    {
+     "id": "o9g10",
+     "length": 98,
+     "width": 104,
+     "height": 30,
+     "weight": 182,
+     "fragile": false
+    },
+    {
+     "id": "o9g11",
+     "length": 237,
+     "width": 192,
+     "height": 80,
+     "weight": 336,
+     "fragile": false
+    },
+    {
+     "id": "o9g12",
+     "length": 180,
+     "width": 63,
+     "height": 23,
+     "weight": 382,
+     "fragile": false
+    },
+    {
+     "id": "o9g13",
+     "length": 46,
+     "width": 129,
+     "height": 64,
+     "weight": 599,
+     "fragile": true
+    },
+    {
+     "id": "o9g14",
+     "length": 48,
+     "width": 117,
+     "height": 111,
+     "weight": 1949,
+     "fragile": true
+    }
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "small",
+      "length": 250,
+      "width": 150,
+      "height": 100,
+      "reinforced": false
+     },
+     "gifts": [
+      "o1g4",
+      "o1g5",
+      "o1g2",
+      "o1g1",
+      "o1g6",
+      "o1g3"
+     ]
+    }
+   ],
+   "unpackable": []
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o2g9",
+      "o2g7",
+      "o2g2",
+      "o2g4",
+      "o2g6",
+      "o2g5",
+      "o2g8",
+      "o2g3"
+     ]
+    },
+    {
+     "box": {
+      "name": "medium",
+      "length": 350,
+      "width": 250,
+      "height": 200,
+      "reinforced": false
+     },
+     "gifts": [
+      "o2g1"
+     ]
+    }
+   ],
+   "unpackable": []
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o3g7",
+      "o3g9",
+      "o3g5",
+      "o3g11",
+      "o3g8",
+      "o3g10",
+      "o3g4",
+      "o3g15",
+      "o3g3",
+      "o3g2"
+     ]
+    },
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o3g14",
+      "o3g1",
+      "o3g13",
+      "o3g16",
+      "o3g12",
+      "o3g6"
+     ]
+    }
+   ],
+   "unpackable": []
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "small",
+      "length": 250,
+      "width": 150,
+      "height": 100,
+      "reinforced": false
+     },
+     "gifts": [
+      "o4g3",
+      "o4g2",
+      "o4g4",
+      "o4g1",
+      "o4g5"
+     ]
+    }
+   ],
+   "unpackable": []
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o5g2",
+      "o5g5",
+      "o5g10",
+      "o5g11",
+      "o5g8",
+      "o5g9",
+      "o5g1",
+      "o5g6",
+      "o5g4",
+      "o5g3"
+     ]
+    }
+   ],
+   "unpackable": [
+    {
+     "id": "o5g7",
+     "reason": "too-large"
+    }
+   ]
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o6g1",
+      "o6g6",
+      "o6g2",
+      "o6g4",
+      "o6g3",
+      "o6g8",
+      "o6g7",
+      "o6g5"
+     ]
+    }
+   ],
+   "unpackable": []
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "tiny",
+      "length": 120,
+      "width": 80,
+      "height": 60,
+      "reinforced": false
+     },
+     "gifts": [
+      "o7g2",
+      "o7g1"
+     ]
+    }
+   ],
+   "unpackable": []
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o8g8",
+      "o8g1",
+      "o8g14",
+      "o8g3",
+      "o8g15",
+      "o8g7",
+      "o8g12"
+     ]
+    },
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o8g13",
+      "o8g4",
+      "o8g16",
+      "o8g10",
+      "o8g11",
+      "o8g5",
+      "o8g9",
+      "o8g6"
+     ]
+    }
+   ],
+   "unpackable": [
+    {
+     "id": "o8g2",
+     "reason": "too-large"
+    }
+   ]
+  },
+  {
+   "boxes": [
+    {
+     "box": {
+      "name": "Crate",
+      "length": 350,
+      "width": 450,
+      "height": 250,
+      "reinforced": true
+     },
+     "gifts": [
+      "o9g11",
+      "o9g2",
+      "o9g1",
+      "o9g14",
+      "o9g5",
+      "o9g13",
+      "o9g3",
+      "o9g8",
+      "o9g7",
+      "o9g6",
+      "o9g10",
+      "o9g4",
+      "o9g12"
+     ]
+    }
+   ],
+   "unpackable": [
+    {
+     "id": "o9g9",
+     "reason": "too-large"
+    }
+   ]
+  }
+ ]
+}

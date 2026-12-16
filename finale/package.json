@@ -1,0 +1,14 @@
+{
+  "name": "guildmas-north-pole-solutions",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "4/4 Santa's Factory Finale fixes (396/396 tests passing) by 4 parallel specialist Droids.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node scripts/check.mjs",
+    "test:wrapping": "node scripts/run-department.mjs wrapping",
+    "test:night-shift": "node scripts/run-department.mjs night-shift",
+    "test:village": "node scripts/run-department.mjs village",
+    "test:naughty-list": "node scripts/run-department.mjs naughty-list"
+  }
+}

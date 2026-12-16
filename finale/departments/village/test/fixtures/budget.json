@@ -1,0 +1,369 @@
+{
+ "items": [
+  {
+   "id": "item-00",
+   "budgetCents": 481054,
+   "start": 41,
+   "finish": 41,
+   "percentComplete": 63,
+   "actualCents": 1031850
+  },
+  {
+   "id": "item-01",
+   "budgetCents": 1933666,
+   "start": 15,
+   "finish": 31,
+   "percentComplete": 85,
+   "actualCents": 372091
+  },
+  {
+   "id": "item-02",
+   "budgetCents": 1312505,
+   "start": 41,
+   "finish": 65,
+   "percentComplete": 93,
+   "actualCents": 1977802
+  },
+  {
+   "id": "item-03",
+   "budgetCents": 118224,
+   "start": 59,
+   "finish": 69,
+   "percentComplete": 58,
+   "actualCents": 1711418
+  },
+  {
+   "id": "item-04",
+   "budgetCents": 1360313,
+   "start": 44,
+   "finish": 44,
+   "percentComplete": 27,
+   "actualCents": 1806536
+  },
+  {
+   "id": "item-05",
+   "budgetCents": 155899,
+   "start": 27,
+   "finish": 27,
+   "percentComplete": 38,
+   "actualCents": 1821828
+  },
+  {
+   "id": "item-06",
+   "budgetCents": 1590117,
+   "start": 26,
+   "finish": 50,
+   "percentComplete": 77,
+   "actualCents": 2629019
+  },
+  {
+   "id": "item-07",
+   "budgetCents": 2493999,
+   "start": 52,
+   "finish": 56,
+   "percentComplete": 23,
+   "actualCents": 2294510
+  },
+  {
+   "id": "item-08",
+   "budgetCents": 528872,
+   "start": 18,
+   "finish": 40,
+   "percentComplete": 23,
+   "actualCents": 1686599
+  },
+  {
+   "id": "item-09",
+   "budgetCents": 1241862,
+   "start": 31,
+   "finish": 37,
+   "percentComplete": 12,
+   "actualCents": 620158
+  },
+  {
+   "id": "item-10",
+   "budgetCents": 1575802,
+   "start": 36,
+   "finish": 46,
+   "percentComplete": 80,
+   "actualCents": 2593573
+  },
+  {
+   "id": "item-11",
+   "budgetCents": 1988451,
+   "start": 47,
+   "finish": 65,
+   "percentComplete": 55,
+   "actualCents": 276584
+  },
+  {
+   "id": "item-12",
+   "budgetCents": 417364,
+   "start": 14,
+   "finish": 27,
+   "percentComplete": 80,
+   "actualCents": 1943631
+  },
+  {
+   "id": "item-13",
+   "budgetCents": 1837426,
+   "start": 2,
+   "finish": 14,
+   "percentComplete": 88,
+   "actualCents": 1501728
+  },
+  {
+   "id": "item-14",
+   "budgetCents": 1370067,
+   "start": 5,
+   "finish": 25,
+   "percentComplete": 20,
+   "actualCents": 1915594
+  },
+  {
+   "id": "item-15",
+   "budgetCents": 299880,
+   "start": 50,
+   "finish": 61,
+   "percentComplete": 88,
+   "actualCents": 2165240
+  },
+  {
+   "id": "item-16",
+   "budgetCents": 2415252,
+   "start": 5,
+   "finish": 13,
+   "percentComplete": 61,
+   "actualCents": 1822936
+  },
+  {
+   "id": "item-17",
+   "budgetCents": 387139,
+   "start": 28,
+   "finish": 30,
+   "percentComplete": 5,
+   "actualCents": 2149485
+  },
+  {
+   "id": "item-18",
+   "budgetCents": 2477770,
+   "start": 46,
+   "finish": 62,
+   "percentComplete": 6,
+   "actualCents": 449408
+  },
+  {
+   "id": "item-19",
+   "budgetCents": 1645466,
+   "start": 12,
+   "finish": 14,
+   "percentComplete": 45,
+   "actualCents": 605786
+  },
+  {
+   "id": "item-20",
+   "budgetCents": 204937,
+   "start": 56,
+   "finish": 59,
+   "percentComplete": 17,
+   "actualCents": 2609276
+  },
+  {
+   "id": "item-21",
+   "budgetCents": 269833,
+   "start": 31,
+   "finish": 46,
+   "percentComplete": 14,
+   "actualCents": 2232999
+  },
+  {
+   "id": "item-22",
+   "budgetCents": 56586,
+   "start": 35,
+   "finish": 36,
+   "percentComplete": 48,
+   "actualCents": 57571
+  },
+  {
+   "id": "item-23",
+   "budgetCents": 827128,
+   "start": 10,
+   "finish": 16,
+   "percentComplete": 30,
+   "actualCents": 1459975
+  },
+  {
+   "id": "item-24",
+   "budgetCents": 1451100,
+   "start": 12,
+   "finish": 26,
+   "percentComplete": 30,
+   "actualCents": 967579
+  },
+  {
+   "id": "item-25",
+   "budgetCents": 2167402,
+   "start": 9,
+   "finish": 9,
+   "percentComplete": 46,
+   "actualCents": 831672
+  },
+  {
+   "id": "item-26",
+   "budgetCents": 1021215,
+   "start": 14,
+   "finish": 38,
+   "percentComplete": 94,
+   "actualCents": 2687799
+  },
+  {
+   "id": "item-27",
+   "budgetCents": 769556,
+   "start": 39,
+   "finish": 39,
+   "percentComplete": 45,
+   "actualCents": 2418290
+  },
+  {
+   "id": "item-28",
+   "budgetCents": 1891108,
+   "start": 14,
+   "finish": 38,
+   "percentComplete": 78,
+   "actualCents": 2102552
+  },
+  {
+   "id": "item-29",
+   "budgetCents": 117553,
+   "start": 22,
+   "finish": 45,
+   "percentComplete": 53,
+   "actualCents": 2616543
+  },
+  {
+   "id": "item-30",
+   "budgetCents": 1671170,
+   "start": 13,
+   "finish": 22,
+   "percentComplete": 51,
+   "actualCents": 1497218
+  },
+  {
+   "id": "item-31",
+   "budgetCents": 824318,
+   "start": 52,
+   "finish": 57,
+   "percentComplete": 89,
+   "actualCents": 2422434
+  },
+  {
+   "id": "item-32",
+   "budgetCents": 1630795,
+   "start": 37,
+   "finish": 37,
+   "percentComplete": 72,
+   "actualCents": 313567
+  },
+  {
+   "id": "item-33",
+   "budgetCents": 1997877,
+   "start": 23,
+   "finish": 37,
+   "percentComplete": 61,
+   "actualCents": 1424273
+  },
+  {
+   "id": "item-34",
+   "budgetCents": 149840,
+   "start": 3,
+   "finish": 12,
+   "percentComplete": 61,
+   "actualCents": 1976268
+  },
+  {
+   "id": "item-35",
+   "budgetCents": 65661,
+   "start": 37,
+   "finish": 56,
+   "percentComplete": 82,
+   "actualCents": 256602
+  }
+ ],
+ "expected": [
+  {
+   "day": 0,
+   "report": {
+    "bacCents": 40747207,
+    "pvCents": 0,
+    "evCents": 21703811,
+    "acCents": 57250394,
+    "cvCents": -35546583,
+    "svCents": 21703811,
+    "cpi": 0.38,
+    "spi": null,
+    "eacCents": 107483135,
+    "etcCents": 50232741
+   }
+  },
+  {
+   "day": 12,
+   "report": {
+    "bacCents": 40747207,
+    "pvCents": 6717008,
+    "evCents": 21703811,
+    "acCents": 57250394,
+    "cvCents": -35546583,
+    "svCents": 14986803,
+    "cpi": 0.38,
+    "spi": 3.23,
+    "eacCents": 107483135,
+    "etcCents": 50232741
+   }
+  },
+  {
+   "day": 27,
+   "report": {
+    "bacCents": 40747207,
+    "pvCents": 18014861,
+    "evCents": 21703811,
+    "acCents": 57250394,
+    "cvCents": -35546583,
+    "svCents": 3688950,
+    "cpi": 0.38,
+    "spi": 1.2,
+    "eacCents": 107483135,
+    "etcCents": 50232741
+   }
+  },
+  {
+   "day": 45,
+   "report": {
+    "bacCents": 40747207,
+    "pvCents": 30701017,
+    "evCents": 21703811,
+    "acCents": 57250394,
+    "cvCents": -35546583,
+    "svCents": -8997206,
+    "cpi": 0.38,
+    "spi": 0.71,
+    "eacCents": 107483135,
+    "etcCents": 50232741
+   }
+  },
+  {
+   "day": 70,
+   "report": {
+    "bacCents": 40747207,
+    "pvCents": 40747207,
+    "evCents": 21703811,
+    "acCents": 57250394,
+    "cvCents": -35546583,
+    "svCents": -19043396,
+    "cpi": 0.38,
+    "spi": 0.53,
+    "eacCents": 107483135,
+    "etcCents": 50232741
+   }
+  }
+ ]
+}

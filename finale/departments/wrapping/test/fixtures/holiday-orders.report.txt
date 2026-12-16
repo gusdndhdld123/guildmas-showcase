@@ -1,0 +1,30 @@
+Gifts: 14  Rolls: 2  Spools: 7  Ribbon: 34900 mm
+
+ID      RECIPIENT             BOX     SHEET     RIBBON
+A-1001  Ava Chen              Large   1420x800    3250
+A-1002  Okafor, Chidi         Large   1420x800    3250
+A-1003  José Álvarez          medium  920x550     2250
+A-1005  李雷与韩梅梅的家人们  medium  920x550     2250
+A-1006  Bo Peep               small   520x350     1450
+A-1007  Santa's Elf #7        medium  920x550     2250
+A-1009  Zoë Müller            Large   1420x800    3250
+A-1010  Lars Åkesson          medium  920x550     2250
+A-1014  Ng Văn An             medium  920x550     2250
+A-1016  Cindy-Lou, Who        medium  920x550     2250
+A-1018  Hans Müller           Large   1420x800    3250
+A-1019  Lucy                  small   520x350     1450
+A-1020  Ørjan                 Large   1420x800    3250
+A-1022  Eve                   medium  920x550     2250
+
+Rejected:
+  A-1004: too-large
+  A-1008: too-large
+  A-1015: too-large
+  A-1021: too-large
+
+Errors:
+  line 13: duplicate-id (id)
+  line 15: invalid-number (weight_g)
+  line 16: invalid-boolean (fragile)
+  line 17: field-count
+  line 22: invalid-number (length_mm)

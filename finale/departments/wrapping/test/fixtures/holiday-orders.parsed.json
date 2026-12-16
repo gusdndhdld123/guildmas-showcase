@@ -1,0 +1,235 @@
+{
+ "items": [
+  {
+   "id": "A-1001",
+   "recipient": "Ava Chen",
+   "length": 420,
+   "width": 310,
+   "height": 120,
+   "weight": 1850,
+   "fragile": false,
+   "note": "Board game",
+   "line": 2
+  },
+  {
+   "id": "A-1002",
+   "recipient": "Okafor, Chidi",
+   "length": 310,
+   "width": 230,
+   "height": 85,
+   "weight": 640,
+   "fragile": true,
+   "note": "Glass ornament, handle with care",
+   "line": 3
+  },
+  {
+   "id": "A-1003",
+   "recipient": "José Álvarez",
+   "length": 250,
+   "width": 180,
+   "height": 60,
+   "weight": 300,
+   "fragile": false,
+   "note": "",
+   "line": 4
+  },
+  {
+   "id": "A-1004",
+   "recipient": "Grandma \"Nan\" Rose",
+   "length": 600,
+   "width": 400,
+   "height": 300,
+   "weight": 4200,
+   "fragile": false,
+   "note": "Knitted blanket\r\n(tell her it's from everyone)",
+   "line": 5
+  },
+  {
+   "id": "A-1005",
+   "recipient": "李雷与韩梅梅的家人们",
+   "length": 180,
+   "width": 120,
+   "height": 40,
+   "weight": 250,
+   "fragile": true,
+   "note": "",
+   "line": 7
+  },
+  {
+   "id": "A-1006",
+   "recipient": "Bo Peep",
+   "length": 150,
+   "width": 100,
+   "height": 100,
+   "weight": 120,
+   "fragile": false,
+   "note": "  leading and trailing spaces  ",
+   "line": 9
+  },
+  {
+   "id": "A-1007",
+   "recipient": "Santa's Elf #7",
+   "length": 200,
+   "width": 200,
+   "height": 200,
+   "weight": 900,
+   "fragile": false,
+   "note": "",
+   "line": 10
+  },
+  {
+   "id": "A-1008",
+   "recipient": "Mei Lin",
+   "length": 500,
+   "width": 400,
+   "height": 380,
+   "weight": 5200,
+   "fragile": false,
+   "note": "Heavy dumbbell set",
+   "line": 11
+  },
+  {
+   "id": "A-1009",
+   "recipient": "Zoë Müller",
+   "length": 320,
+   "width": 240,
+   "height": 90,
+   "weight": 700,
+   "fragile": true,
+   "note": "Fragile snow globe",
+   "line": 12
+  },
+  {
+   "id": "A-1002",
+   "recipient": "Chidi Okafor",
+   "length": 100,
+   "width": 100,
+   "height": 100,
+   "weight": 100,
+   "fragile": false,
+   "note": "second row with a used id",
+   "line": 13
+  },
+  {
+   "id": "A-1010",
+   "recipient": "Lars Åkesson",
+   "length": 350,
+   "width": 250,
+   "height": 100,
+   "weight": 500,
+   "fragile": false,
+   "note": "",
+   "line": 14
+  },
+  {
+   "id": "A-1014",
+   "recipient": "Ng Văn An",
+   "length": 280,
+   "width": 200,
+   "height": 70,
+   "weight": 450,
+   "fragile": false,
+   "note": "📚 Book set, 3 volumes",
+   "line": 18
+  },
+  {
+   "id": "A-1015",
+   "recipient": "Rudolph",
+   "length": 900,
+   "width": 600,
+   "height": 500,
+   "weight": 9000,
+   "fragile": false,
+   "note": "Sleigh bell collection",
+   "line": 19
+  },
+  {
+   "id": "A-1016",
+   "recipient": "Cindy-Lou, Who",
+   "length": 260,
+   "width": 200,
+   "height": 80,
+   "weight": 350,
+   "fragile": true,
+   "note": "Wrapped twice\r\nand tied with a \"big\" bow",
+   "line": 20
+  },
+  {
+   "id": "A-1018",
+   "recipient": "Hans Müller",
+   "length": 430,
+   "width": 330,
+   "height": 190,
+   "weight": 3000,
+   "fragile": false,
+   "note": "",
+   "line": 23
+  },
+  {
+   "id": "A-1019",
+   "recipient": "Lucy",
+   "length": 200,
+   "width": 150,
+   "height": 60,
+   "weight": 200,
+   "fragile": false,
+   "note": "",
+   "line": 24
+  },
+  {
+   "id": "A-1020",
+   "recipient": "Ørjan",
+   "length": 340,
+   "width": 240,
+   "height": 110,
+   "weight": 800,
+   "fragile": true,
+   "note": "",
+   "line": 25
+  },
+  {
+   "id": "A-1021",
+   "recipient": "Beau",
+   "length": 550,
+   "width": 440,
+   "height": 330,
+   "weight": 6100,
+   "fragile": false,
+   "note": "Tool kit",
+   "line": 26
+  },
+  {
+   "id": "A-1022",
+   "recipient": "Eve",
+   "length": 299,
+   "width": 199,
+   "height": 59,
+   "weight": 10,
+   "fragile": false,
+   "note": "",
+   "line": 27
+  }
+ ],
+ "errors": [
+  {
+   "line": 15,
+   "code": "invalid-number",
+   "column": "weight_g"
+  },
+  {
+   "line": 16,
+   "code": "invalid-boolean",
+   "column": "fragile"
+  },
+  {
+   "line": 17,
+   "code": "field-count",
+   "column": null
+  },
+  {
+   "line": 22,
+   "code": "invalid-number",
+   "column": "length_mm"
+  }
+ ]
+}

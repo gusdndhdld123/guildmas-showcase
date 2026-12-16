@@ -1,0 +1,200 @@
+{
+ "gifts": [
+  {
+   "id": "A-1001",
+   "recipient": "Ava Chen",
+   "box": "Large",
+   "sheet": {
+    "wrap": 1420,
+    "span": 800
+   },
+   "ribbon": 3250
+  },
+  {
+   "id": "A-1002",
+   "recipient": "Okafor, Chidi",
+   "box": "Large",
+   "sheet": {
+    "wrap": 1420,
+    "span": 800
+   },
+   "ribbon": 3250
+  },
+  {
+   "id": "A-1003",
+   "recipient": "José Álvarez",
+   "box": "medium",
+   "sheet": {
+    "wrap": 920,
+    "span": 550
+   },
+   "ribbon": 2250
+  },
+  {
+   "id": "A-1005",
+   "recipient": "李雷与韩梅梅的家人们",
+   "box": "medium",
+   "sheet": {
+    "wrap": 920,
+    "span": 550
+   },
+   "ribbon": 2250
+  },
+  {
+   "id": "A-1006",
+   "recipient": "Bo Peep",
+   "box": "small",
+   "sheet": {
+    "wrap": 520,
+    "span": 350
+   },
+   "ribbon": 1450
+  },
+  {
+   "id": "A-1007",
+   "recipient": "Santa's Elf #7",
+   "box": "medium",
+   "sheet": {
+    "wrap": 920,
+    "span": 550
+   },
+   "ribbon": 2250
+  },
+  {
+   "id": "A-1009",
+   "recipient": "Zoë Müller",
+   "box": "Large",
+   "sheet": {
+    "wrap": 1420,
+    "span": 800
+   },
+   "ribbon": 3250
+  },
+  {
+   "id": "A-1010",
+   "recipient": "Lars Åkesson",
+   "box": "medium",
+   "sheet": {
+    "wrap": 920,
+    "span": 550
+   },
+   "ribbon": 2250
+  },
+  {
+   "id": "A-1014",
+   "recipient": "Ng Văn An",
+   "box": "medium",
+   "sheet": {
+    "wrap": 920,
+    "span": 550
+   },
+   "ribbon": 2250
+  },
+  {
+   "id": "A-1016",
+   "recipient": "Cindy-Lou, Who",
+   "box": "medium",
+   "sheet": {
+    "wrap": 920,
+    "span": 550
+   },
+   "ribbon": 2250
+  },
+  {
+   "id": "A-1018",
+   "recipient": "Hans Müller",
+   "box": "Large",
+   "sheet": {
+    "wrap": 1420,
+    "span": 800
+   },
+   "ribbon": 3250
+  },
+  {
+   "id": "A-1019",
+   "recipient": "Lucy",
+   "box": "small",
+   "sheet": {
+    "wrap": 520,
+    "span": 350
+   },
+   "ribbon": 1450
+  },
+  {
+   "id": "A-1020",
+   "recipient": "Ørjan",
+   "box": "Large",
+   "sheet": {
+    "wrap": 1420,
+    "span": 800
+   },
+   "ribbon": 3250
+  },
+  {
+   "id": "A-1022",
+   "recipient": "Eve",
+   "box": "medium",
+   "sheet": {
+    "wrap": 920,
+    "span": 550
+   },
+   "ribbon": 2250
+  }
+ ],
+ "rejected": [
+  {
+   "id": "A-1004",
+   "reason": "too-large"
+  },
+  {
+   "id": "A-1008",
+   "reason": "too-large"
+  },
+  {
+   "id": "A-1015",
+   "reason": "too-large"
+  },
+  {
+   "id": "A-1021",
+   "reason": "too-large"
+  }
+ ],
+ "errors": [
+  {
+   "line": 13,
+   "code": "duplicate-id",
+   "column": "id",
+   "message": "id \"A-1002\" appears more than once; only the first row is used"
+  },
+  {
+   "line": 15,
+   "code": "invalid-number",
+   "column": "weight_g",
+   "message": "weight_g must be a positive integer, got \"12ab\""
+  },
+  {
+   "line": 16,
+   "code": "invalid-boolean",
+   "column": "fragile",
+   "message": "fragile must be true or false, got \"maybe\""
+  },
+  {
+   "line": 17,
+   "code": "field-count",
+   "column": null,
+   "message": "expected 8 fields but found 5"
+  },
+  {
+   "line": 22,
+   "code": "invalid-number",
+   "column": "length_mm",
+   "message": "length_mm must be a positive integer, got \"0\""
+  }
+ ],
+ "totals": {
+  "gifts": 14,
+  "rolls": 2,
+  "spools": 7,
+  "ribbonMm": 34900
+ }
+}

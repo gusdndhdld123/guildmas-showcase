@@ -1,0 +1,392 @@
+{
+ "recipes": {
+  "toy-train": {
+   "needs": {
+    "wheel": 4,
+    "train-body": 1,
+    "bolt": 8
+   }
+  },
+  "toy-car": {
+   "needs": {
+    "wheel": 4,
+    "car-body": 1,
+    "bolt": 6
+   }
+  },
+  "toy-robot": {
+   "makes": 2,
+   "needs": {
+    "robot-torso": 1,
+    "wheel": 2,
+    "bolt": 20,
+    "circuit": 3
+   }
+  },
+  "wheel": {
+   "makes": 6,
+   "needs": {
+    "rubber": 1,
+    "axle-pin": 2,
+    "hub": 1
+   }
+  },
+  "hub": {
+   "makes": 10,
+   "needs": {
+    "steel-sheet": 1
+   }
+  },
+  "bolt": {
+   "makes": 1,
+   "needs": {
+    "steel-rod": 1
+   }
+  },
+  "train-body": {
+   "needs": {
+    "plank": 3,
+    "paint": 1
+   }
+  },
+  "car-body": {
+   "makes": 2,
+   "needs": {
+    "plank": 2,
+    "paint": 1,
+    "steel-sheet": 1
+   }
+  },
+  "robot-torso": {
+   "makes": 3,
+   "needs": {
+    "steel-sheet": 2,
+    "paint": 1,
+    "circuit": 1
+   }
+  },
+  "circuit": {
+   "makes": 25,
+   "needs": {
+    "copper": 2,
+    "resin": 1
+   }
+  },
+  "gift-set": {
+   "needs": {
+    "toy-train": 1,
+    "toy-car": 1,
+    "toy-robot": 1,
+    "ribbon": 2
+   }
+  },
+  "axle-pin": {
+   "makes": 100,
+   "needs": {
+    "steel-rod": 3
+   }
+  }
+ },
+ "orders": {
+  "toy-train": 2100000,
+  "toy-car": 1000000,
+  "gift-set": 900000,
+  "toy-robot": 333333,
+  "ribbon": 5
+ },
+ "stock": {
+  "plank": 1000000,
+  "paint": 40000,
+  "rubber": 0,
+  "steel-sheet": 12345,
+  "copper": 77,
+  "ribbon": 3
+ },
+ "packs": {
+  "plank": 12,
+  "paint": 500,
+  "rubber": 1000,
+  "resin": 250,
+  "copper": 40,
+  "ribbon": 25,
+  "steel-sheet": 4,
+  "steel-rod": 5000
+ },
+ "prices": {
+  "copper": {
+   "cents": 322,
+   "per": 10
+  },
+  "paint": {
+   "cents": 285,
+   "per": 1
+  },
+  "plank": {
+   "cents": 285,
+   "per": 1
+  },
+  "resin": {
+   "cents": 107,
+   "per": 20
+  },
+  "ribbon": {
+   "cents": 169,
+   "per": 10
+  },
+  "rubber": {
+   "cents": 322,
+   "per": 10
+  },
+  "steel-rod": {
+   "cents": 433,
+   "per": 1
+  },
+  "steel-sheet": {
+   "cents": 507,
+   "per": 1
+  }
+ },
+ "expected": {
+  "explode": {
+   "items": [
+    {
+     "item": "axle-pin",
+     "demand": 6944446,
+     "batches": 69445,
+     "produced": 6944500,
+     "surplus": 54
+    },
+    {
+     "item": "bolt",
+     "demand": 47733340,
+     "batches": 47733340,
+     "produced": 47733340,
+     "surplus": 0
+    },
+    {
+     "item": "car-body",
+     "demand": 1900000,
+     "batches": 950000,
+     "produced": 1900000,
+     "surplus": 0
+    },
+    {
+     "item": "circuit",
+     "demand": 2055557,
+     "batches": 82223,
+     "produced": 2055575,
+     "surplus": 18
+    },
+    {
+     "item": "gift-set",
+     "demand": 900000,
+     "batches": 900000,
+     "produced": 900000,
+     "surplus": 0
+    },
+    {
+     "item": "hub",
+     "demand": 3472223,
+     "batches": 347223,
+     "produced": 3472230,
+     "surplus": 7
+    },
+    {
+     "item": "robot-torso",
+     "demand": 616667,
+     "batches": 205556,
+     "produced": 616668,
+     "surplus": 1
+    },
+    {
+     "item": "toy-car",
+     "demand": 1900000,
+     "batches": 1900000,
+     "produced": 1900000,
+     "surplus": 0
+    },
+    {
+     "item": "toy-robot",
+     "demand": 1233333,
+     "batches": 616667,
+     "produced": 1233334,
+     "surplus": 1
+    },
+    {
+     "item": "toy-train",
+     "demand": 3000000,
+     "batches": 3000000,
+     "produced": 3000000,
+     "surplus": 0
+    },
+    {
+     "item": "train-body",
+     "demand": 3000000,
+     "batches": 3000000,
+     "produced": 3000000,
+     "surplus": 0
+    },
+    {
+     "item": "wheel",
+     "demand": 20833334,
+     "batches": 3472223,
+     "produced": 20833338,
+     "surplus": 4
+    }
+   ],
+   "raw": [
+    {
+     "item": "copper",
+     "quantity": 164446
+    },
+    {
+     "item": "paint",
+     "quantity": 4155556
+    },
+    {
+     "item": "plank",
+     "quantity": 10900000
+    },
+    {
+     "item": "resin",
+     "quantity": 82223
+    },
+    {
+     "item": "ribbon",
+     "quantity": 1800005
+    },
+    {
+     "item": "rubber",
+     "quantity": 3472223
+    },
+    {
+     "item": "steel-rod",
+     "quantity": 47941675
+    },
+    {
+     "item": "steel-sheet",
+     "quantity": 1708335
+    }
+   ]
+  },
+  "buyList": [
+   {
+    "item": "copper",
+    "needed": 164446,
+    "fromStock": 77,
+    "toBuy": 164369,
+    "packs": 4110,
+    "ordered": 164400,
+    "leftover": 31
+   },
+   {
+    "item": "paint",
+    "needed": 4155556,
+    "fromStock": 40000,
+    "toBuy": 4115556,
+    "packs": 8232,
+    "ordered": 4116000,
+    "leftover": 444
+   },
+   {
+    "item": "plank",
+    "needed": 10900000,
+    "fromStock": 1000000,
+    "toBuy": 9900000,
+    "packs": 825000,
+    "ordered": 9900000,
+    "leftover": 0
+   },
+   {
+    "item": "resin",
+    "needed": 82223,
+    "fromStock": 0,
+    "toBuy": 82223,
+    "packs": 329,
+    "ordered": 82250,
+    "leftover": 27
+   },
+   {
+    "item": "ribbon",
+    "needed": 1800005,
+    "fromStock": 3,
+    "toBuy": 1800002,
+    "packs": 72001,
+    "ordered": 1800025,
+    "leftover": 23
+   },
+   {
+    "item": "rubber",
+    "needed": 3472223,
+    "fromStock": 0,
+    "toBuy": 3472223,
+    "packs": 3473,
+    "ordered": 3473000,
+    "leftover": 777
+   },
+   {
+    "item": "steel-rod",
+    "needed": 47941675,
+    "fromStock": 0,
+    "toBuy": 47941675,
+    "packs": 9589,
+    "ordered": 47945000,
+    "leftover": 3325
+   },
+   {
+    "item": "steel-sheet",
+    "needed": 1708335,
+    "fromStock": 12345,
+    "toBuy": 1695990,
+    "packs": 423998,
+    "ordered": 1695992,
+    "leftover": 2
+   }
+  ],
+  "bill": {
+   "lines": [
+    {
+     "item": "copper",
+     "quantity": 164400,
+     "totalCents": 5293680
+    },
+    {
+     "item": "paint",
+     "quantity": 4116000,
+     "totalCents": 1173060000
+    },
+    {
+     "item": "plank",
+     "quantity": 9900000,
+     "totalCents": 2821500000
+    },
+    {
+     "item": "resin",
+     "quantity": 82250,
+     "totalCents": 440038
+    },
+    {
+     "item": "ribbon",
+     "quantity": 1800025,
+     "totalCents": 30420423
+    },
+    {
+     "item": "rubber",
+     "quantity": 3473000,
+     "totalCents": 111830600
+    },
+    {
+     "item": "steel-rod",
+     "quantity": 47945000,
+     "totalCents": 20760185000
+    },
+    {
+     "item": "steel-sheet",
+     "quantity": 1695992,
+     "totalCents": 859867944
+    }
+   ],
+   "totalCents": 25762597685
+  }
+ }
+}
